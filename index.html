@@ -75,72 +75,72 @@ this C++ toolkit, which allows you to create GUIs from within Lua
 scripts.</p>
 
 <p><strong>fltk4lua</strong> is available via the <a href="http://luarocks.org/">LuaRocks package manager</a>. For
-details about building/installing the module see <a href="#building">here</a>.</p>
+details about building/installing the module see <a href="#Building">here</a>.</p>
 
 <p>Although FLTK is a small GUI toolkit, it still has many classes and
 functions. <strong>fltk4lua</strong> currently exports more than 50 different
 userdata types and hundreds of C++ functions. Fortunately the Lua API
-is <a href="#luavscpp">very close to the C++ API</a>, so you can use the
+is <a href="#LuavsCpp">very close to the C++ API</a>, so you can use the
 <a href="http://www.fltk.org/doc-1.3/index.html">official FLTK documentation</a>, and look at the Lua examples in the
 repository, or at the source code.</p>
 
 
 <p>However, here is a list of userdata types/functions/properties that
 are available in Lua. The format of the listing (especially the
-function prototypes) is specified <a href="#formatspec">here</a>.</p>
+function prototypes) is specified <a href="#FormatSpec">here</a>.</p>
 
 <ul>
-    <li><a href="#image"><code>Image</code> (abstract)</a></li>
-    <li><a href="#shared_image"><code>Shared_Image</code></a></li>
-    <li><a href="#widget"><code>Widget</code> (abstract)</a></li>
-    <li><a href="#box"><code>Box</code></a></li>
-    <li><a href="#button"><code>Button</code></a></li>
-    <li><a href="#light_button"><code>Light_Button</code></a></li>
-    <li><a href="#check_button"><code>Check_Button</code></a></li>
-    <li><a href="#repeat_button"><code>Repeat_Button</code></a></li>
-    <li><a href="#return_button"><code>Return_Button</code></a></li>
-    <li><a href="#round_button"><code>Round_Button</code></a></li>
-    <li><a href="#chart"><code>Chart</code></a></li>
-    <li><a href="#clock_output"><code>Clock_Output</code></a></li>
-    <li><a href="#clock"><code>Clock</code></a></li>
-    <li><a href="#group"><code>Group</code></a></li>
-    <li><a href="#browser_"><code>Browser_</code> (abstract)</a></li>
-    <li><a href="#browser"><code>Browser</code></a></li>
-    <li><a href="#file_browser"><code>File_Browser</code></a></li>
-    <li><a href="#check_browser"><code>Check_Browser</code></a></li>
-    <li><a href="#color_chooser"><code>Color_Chooser</code></a></li>
-    <li><a href="#input_choice"><code>Input_Choice</code></a></li>
-    <li><a href="#pack"><code>Pack</code></a></li>
-    <li><a href="#scroll"><code>Scroll</code></a></li>
-    <li><a href="#spinner"><code>Spinner</code></a></li>
-    <li><a href="#tabs"><code>Tabs</code></a></li>
-    <li><a href="#tile"><code>Tile</code></a></li>
-    <li><a href="#window"><code>Window</code></a></li>
-    <li><a href="#wizard"><code>Wizard</code></a></li>
-    <li><a href="#input"><code>Input</code></a></li>
-    <li><a href="#file_input"><code>File_Input</code></a></li>
-    <li><a href="#menu"><code>Menu</code> (abstract)</a></li>
-    <li><a href="#choice"><code>Choice</code></a></li>
-    <li><a href="#menu_bar"><code>Menu_Bar</code></a></li>
-    <li><a href="#menu_button"><code>Menu_Button</code></a></li>
-    <li><a href="#progress"><code>Progress</code></a></li>
-    <li><a href="#valuator"><code>Valuator</code> (abstract)</a></li>
-    <li><a href="#adjuster"><code>Adjuster</code></a></li>
-    <li><a href="#counter"><code>Counter</code></a></li>
-    <li><a href="#dial"><code>Dial</code></a></li>
-    <li><a href="#roller"><code>Roller</code></a></li>
-    <li><a href="#slider"><code>Slider</code></a></li>
-    <li><a href="#scrollbar"><code>Scrollbar</code></a></li>
-    <li><a href="#value_slider"><code>Value_Slider</code></a></li>
-    <li><a href="#value_input"><code>Value_Input</code></a></li>
-    <li><a href="#value_output"><code>Value_Output</code></a></li>
-    <li><a href="#functions">additional module functions</a></li>
+    <li><a href="#Image"><code>Image</code> (abstract)</a></li>
+    <li><a href="#Shared_Image"><code>Shared_Image</code></a></li>
+    <li><a href="#Widget"><code>Widget</code> (abstract)</a></li>
+    <li><a href="#Box"><code>Box</code></a></li>
+    <li><a href="#Button"><code>Button</code></a></li>
+    <li><a href="#Light_Button"><code>Light_Button</code></a></li>
+    <li><a href="#Check_Button"><code>Check_Button</code></a></li>
+    <li><a href="#Repeat_Button"><code>Repeat_Button</code></a></li>
+    <li><a href="#Return_Button"><code>Return_Button</code></a></li>
+    <li><a href="#Round_Button"><code>Round_Button</code></a></li>
+    <li><a href="#Chart"><code>Chart</code></a></li>
+    <li><a href="#Clock_Output"><code>Clock_Output</code></a></li>
+    <li><a href="#Clock"><code>Clock</code></a></li>
+    <li><a href="#Group"><code>Group</code></a></li>
+    <li><a href="#Browser_"><code>Browser_</code> (abstract)</a></li>
+    <li><a href="#Browser"><code>Browser</code></a></li>
+    <li><a href="#File_Browser"><code>File_Browser</code></a></li>
+    <li><a href="#Check_Browser"><code>Check_Browser</code></a></li>
+    <li><a href="#Color_Chooser"><code>Color_Chooser</code></a></li>
+    <li><a href="#Input_Choice"><code>Input_Choice</code></a></li>
+    <li><a href="#Pack"><code>Pack</code></a></li>
+    <li><a href="#Scroll"><code>Scroll</code></a></li>
+    <li><a href="#Spinner"><code>Spinner</code></a></li>
+    <li><a href="#Tabs"><code>Tabs</code></a></li>
+    <li><a href="#Tile"><code>Tile</code></a></li>
+    <li><a href="#Window"><code>Window</code></a></li>
+    <li><a href="#Wizard"><code>Wizard</code></a></li>
+    <li><a href="#Input"><code>Input</code></a></li>
+    <li><a href="#File_Input"><code>File_Input</code></a></li>
+    <li><a href="#Menu"><code>Menu</code> (abstract)</a></li>
+    <li><a href="#Choice"><code>Choice</code></a></li>
+    <li><a href="#Menu_Bar"><code>Menu_Bar</code></a></li>
+    <li><a href="#Menu_Button"><code>Menu_Button</code></a></li>
+    <li><a href="#Progress"><code>Progress</code></a></li>
+    <li><a href="#Valuator"><code>Valuator</code> (abstract)</a></li>
+    <li><a href="#Adjuster"><code>Adjuster</code></a></li>
+    <li><a href="#Counter"><code>Counter</code></a></li>
+    <li><a href="#Dial"><code>Dial</code></a></li>
+    <li><a href="#Roller"><code>Roller</code></a></li>
+    <li><a href="#Slider"><code>Slider</code></a></li>
+    <li><a href="#Scrollbar"><code>Scrollbar</code></a></li>
+    <li><a href="#Value_Slider"><code>Value_Slider</code></a></li>
+    <li><a href="#Value_Input"><code>Value_Input</code></a></li>
+    <li><a href="#Value_Output"><code>Value_Output</code></a></li>
+    <li><a href="#Functions">additional module functions</a></li>
 </ul>
 
 
 <hr />
 
-<a name="building" id="building"></a>
+<a name="Building" id="Building"></a>
 <h2>Building/Installing</h2>
 
 <p><strong>fltk4lua</strong> is compatible with Lua 5.1 (including LuaJIT), 5.2, and
@@ -181,7 +181,7 @@ necessary thanks to <code>fltk-config</code>.)</p>
 
 
 
-<a name="luavscpp" id="luavscpp"></a>
+<a name="LuavsCpp" id="LuavsCpp"></a>
 <h2>Differences Lua API vs. C++ API</h2>
 
 <p>In general there are the following differences between Lua API and C++
@@ -227,7 +227,7 @@ of your Lua source file):</p>
 </ul>
 
 
-<a name="formatspec" id="formatspec"></a>
+<a name="FormatSpec" id="FormatSpec"></a>
 <h2>Interface Format Spec</h2>
 
 <p>The function/property prototypes are listed using the following
@@ -257,7 +257,7 @@ takes precedence, and methods/properties defined on the sub-class take
 precedence over inherited ones.</p>
 
 
-<a name="image" id="image"></a>
+<a name="Image" id="Image"></a>
 <h3><code>Image</code> (abstract):</h3>
 
 <ul>
@@ -271,7 +271,7 @@ precedence over inherited ones.</p>
 </ul>
 
 
-<a name="shared_image" id="shared_image"></a>
+<a name="Shared_Image" id="Shared_Image"></a>
 <h3><code>Shared_Image</code>:</h3>
 
 <ul>
@@ -279,13 +279,13 @@ precedence over inherited ones.</p>
     <li><code>fl.Shared_Image.find( s, ni, ni ) ==&gt; u</code></li>
     <li><code>obj:copy( i, i ) ==&gt; u</code></li>
     <li><code>obj:reload()</code></li>
-    <li>methods defined for the <a href="#image"><code>Image</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Image"><code>Image</code></a> userdata type</li>
     <li><code>obj.name  [get: s; set: -]</code></li>
-    <li>properties defined for the <a href="#image"><code>Image</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Image"><code>Image</code></a> userdata type</li>
 </ul>
 
 
-<a name="widget" id="widget"></a>
+<a name="Widget" id="Widget"></a>
 <h3><code>Widget</code> (abstract):</h3>
 
 <ul>
@@ -343,18 +343,18 @@ precedence over inherited ones.</p>
 </ul>
 
 
-<a name="box" id="box"></a>
+<a name="Box" id="Box"></a>
 <h3><code>Box</code>:</h3>
 
 <ul>
     <li><code>fl.Box( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Box( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="button" id="button"></a>
+<a name="Button" id="Button"></a>
 <h3><code>Button</code>:</h3>
 
 <ul>
@@ -363,13 +363,13 @@ precedence over inherited ones.</p>
     <li><code>obj:clear() ==&gt; b</code></li>
     <li><code>obj:set() ==&gt; b</code></li>
     <li><code>obj:setonly()</code></li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.type  [get: s; set: s]</code></li>
     <li><code>obj.value  [get: b; set: b]</code></li>
     <li><code>obj.down_box  [get: s; set: s]</code></li>
     <li><code>obj.shortcut  [get: u; set: isu]</code></li>
     <li><code>obj.down_color  [get: u; set: iu]</code></li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>Different behavior for the button can be selected by setting its
@@ -382,73 +382,73 @@ precedence over inherited ones.</p>
 </ul>
 
 
-<a name="light_button" id="light_button"></a>
+<a name="Light_Button" id="Light_Button"></a>
 <h3><code>Light_Button</code>:</h3>
 
 <ul>
     <li><code>fl.Light_Button( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Light_Button( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#button"><code>Button</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
-    <li>properties defined for the <a href="#button"><code>Button</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Button"><code>Button</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Button"><code>Button</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="check_button" id="check_button"></a>
+<a name="Check_Button" id="Check_Button"></a>
 <h3><code>Check_Button</code>:</h3>
 
 <ul>
     <li><code>fl.Check_Button( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Check_Button( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#button"><code>Button</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
-    <li>properties defined for the <a href="#button"><code>Button</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Button"><code>Button</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Button"><code>Button</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="repeat_button" id="repeat_button"></a>
+<a name="Repeat_Button" id="Repeat_Button"></a>
 <h3><code>Repeat_Button</code>:</h3>
 
 <ul>
     <li><code>fl.Repeat_Button( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Repeat_Button( t ) ==&gt; u</code> (table constructor syntax)</li>
     <li><code>obj:deactivate()</code></li>
-    <li>methods defined for the <a href="#button"><code>Button</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
-    <li>properties defined for the <a href="#button"><code>Button</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Button"><code>Button</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Button"><code>Button</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="return_button" id="return_button"></a>
+<a name="Return_Button" id="Return_Button"></a>
 <h3><code>Return_Button</code>:</h3>
 
 <ul>
     <li><code>fl.Return_Button( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Return_Button( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#button"><code>Button</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
-    <li>properties defined for the <a href="#button"><code>Button</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Button"><code>Button</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Button"><code>Button</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="round_button" id="round_button"></a>
+<a name="Round_Button" id="Round_Button"></a>
 <h3><code>Round_Button</code>:</h3>
 
 <ul>
     <li><code>fl.Round_Button( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Round_Button( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#button"><code>Button</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
-    <li>properties defined for the <a href="#button"><code>Button</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Button"><code>Button</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Button"><code>Button</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="chart" id="chart"></a>
+<a name="Chart" id="Chart"></a>
 <h3><code>Chart</code>:</h3>
 
 <ul>
@@ -461,7 +461,7 @@ precedence over inherited ones.</p>
     <li><code>obj:insert( i, d, ns, niu )</code></li>
     <li><code>obj:replace( i, d, ns, niu )</code></li>
     <li><code>obj:size( i, i )</code></li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.type  [get: s; set: s]</code></li>
     <li><code>obj.maxsize  [get: i; set: i]</code></li>
     <li><code>obj.autosize  [get: b; set: b]</code></li>
@@ -469,7 +469,7 @@ precedence over inherited ones.</p>
     <li><code>obj.textcolor  [get: u; set: iu]</code></li>
     <li><code>obj.chart_size  [get: i; set: -]</code> (corresponds to
     <code>Fl_Chart::size()</code>)</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>The <code>type</code> property of charts can be set to one of the following
@@ -486,7 +486,7 @@ values:</p>
 </ul>
 
 
-<a name="clock_output" id="clock_output"></a>
+<a name="Clock_Output" id="Clock_Output"></a>
 <h3><code>Clock_Output</code>:</h3>
 
 <ul>
@@ -494,14 +494,14 @@ values:</p>
     <li><code>fl.Clock_Output( t ) ==&gt; u</code> (table constructor syntax)</li>
     <li><code>obj:setvalue( i, i, i )</code> (corresponds to
     <code>Fl_Clock_Output::value(int, int, int)</code>)</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.hour  [get: i; set: -]</code></li>
     <li><code>obj.type  [get: s; set: s]</code></li>
     <li><code>obj.value  [get: id; set: id]</code> (type depends on size of
     <code>lua_Integer</code>)</li>
     <li><code>obj.minute  [get: i; set: -]</code></li>
     <li><code>obj.second  [get: i; set: -]</code></li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>The <code>type</code> property of the clock (output) can be set to one of the
@@ -513,22 +513,22 @@ following values:</p>
 </ul>
 
 
-<a name="clock" id="clock"></a>
+<a name="Clock" id="Clock"></a>
 <h3><code>Clock</code>:</h3>
 
 <ul>
     <li><code>fl.Clock( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Clock( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#clock_output"><code>Clock_Output</code></a> userdata
+    <li>methods defined for the <a href="#Clock_Output"><code>Clock_Output</code></a> userdata
     type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
-    <li>properties defined for the <a href="#clock_output"><code>Clock_Output</code></a> userdata
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Clock_Output"><code>Clock_Output</code></a> userdata
     type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="group" id="group"></a>
+<a name="Group" id="Group"></a>
 <h3><code>Group</code>:</h3>
 
 <ul>
@@ -546,15 +546,15 @@ following values:</p>
     <li><code>obj:find( u ) ==&gt; i</code></li>
     <li><code>obj:insert( u, i )</code></li>
     <li><code>obj:remove( i )</code></li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.children  [get: i; set: -]</code></li>
     <li><code>obj.resizable  [get: nu; set: nu]</code></li>
     <li><code>obj.clip_children  [get: b; set: b]</code></li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="browser_" id="browser_"></a>
+<a name="Browser_" id="Browser_"></a>
 <h3><code>Browser_</code> (abstract):</h3>
 
 <ul>
@@ -586,7 +586,7 @@ the following values to select which scrollbars are shown:</p>
 </ul>
 
 
-<a name="browser" id="browser"></a>
+<a name="Browser" id="Browser"></a>
 <h3><code>Browser</code>:</h3>
 
 <ul>
@@ -609,8 +609,8 @@ the following values to select which scrollbars are shown:</p>
     <li><code>obj:text( i ) ==&gt; ns</code></li>
     <li><code>obj:text( i, s )</code></li>
     <li><code>obj:visible( i ) ==&gt; b</code></li>
-    <li>methods defined for the <a href="#browser_"><code>Browser_</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Browser_"><code>Browser_</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.type  [get: s; set: s]</code></li>
     <li><code>obj.value  [get: i; set: i]</code></li>
     <li><code>obj.nitems  [get: i; set: -]</code> (corresponds to
@@ -621,8 +621,8 @@ the following values to select which scrollbars are shown:</p>
     <li><code>obj.column_char  [get: s; set: -]</code></li>
     <li><code>obj.format_char  [get: s; set: -]</code></li>
     <li><code>obj.column_widths  [get: t; set: t]</code></li>
-    <li>properties defined for the <a href="#browser_"><code>Browser_</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Browser_"><code>Browser_</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>(note: <code>Browser</code> does not inherit the methods and properties of
@@ -640,23 +640,23 @@ the following values to select which scrollbars are shown:</p>
 </ul>
 
 
-<a name="file_browser" id="file_browser"></a>
+<a name="File_Browser" id="File_Browser"></a>
 <h3><code>File_Browser</code>:</h3>
 
 <ul>
     <li><code>fl.File_Browser( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.File_Browser( t ) ==&gt; u</code> (table constructor syntax)</li>
     <li><code>obj:load( s, s ) ==&gt; b / (n, s, i)</code></li>
-    <li>methods defined for the <a href="#browser"><code>Browser</code></a> userdata type</li>
-    <li>methods defined for the <a href="#browser_"><code>Browser_</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Browser"><code>Browser</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Browser_"><code>Browser_</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.filter  [get: s; set: s]</code></li>
     <li><code>obj.filetype  [get: s; set: s]</code></li>
     <li><code>obj.iconsize  [get: i; set: i]</code></li>
     <li><code>obj.textsize  [get: i; set: i]</code></li>
-    <li>properties defined for the <a href="#browser"><code>Browser</code></a> userdata type</li>
-    <li>properties defined for the <a href="#browser_"><code>Browser_</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Browser"><code>Browser</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Browser_"><code>Browser_</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>(note: <code>File_Browser</code> does not inherit the methods and properties of
@@ -672,7 +672,7 @@ following values:</p>
 </ul>
 
 
-<a name="check_browser" id="check_browser"></a>
+<a name="Check_Browser" id="Check_Browser"></a>
 <h3><code>Check_Browser</code>:</h3>
 
 <ul>
@@ -687,13 +687,13 @@ following values:</p>
     <li><code>obj:remove( i ) ==&gt; i</code></li>
     <li><code>obj:set_checked( i )</code></li>
     <li><code>obj:text( i ) ==&gt; ns</code></li>
-    <li>methods defined for the <a href="#browser_"><code>Browser_</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Browser_"><code>Browser_</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.value  [get: i; set: -]</code></li>
     <li><code>obj.nitems  [get: i; set: -]</code></li>
     <li><code>obj.nchecked  [get: i; set: -]</code></li>
-    <li>properties defined for the <a href="#browser_"><code>Browser_</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Browser_"><code>Browser_</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>(note: <code>Check_Browser</code> does not inherit the methods and properties of
@@ -701,7 +701,7 @@ following values:</p>
 <code>Fl_Group</code>!)</p>
 
 
-<a name="color_chooser" id="color_chooser"></a>
+<a name="Color_Chooser" id="Color_Chooser"></a>
 <h3><code>Color_Chooser</code>:</h3>
 
 <ul>
@@ -709,7 +709,7 @@ following values:</p>
     <li><code>fl.Color_Chooser( t ) ==&gt; u</code> (table constructor syntax)</li>
     <li><code>obj:rgb( d, d, d ) ==&gt; b</code></li>
     <li><code>obj:hsv( d, d, d ) ==&gt; b</code></li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.r  [get: d; set: -]</code></li>
     <li><code>obj.g  [get: d; set: -]</code></li>
     <li><code>obj.b  [get: d; set: -]</code></li>
@@ -717,7 +717,7 @@ following values:</p>
     <li><code>obj.mode  [get: i; set: i]</code></li>
     <li><code>obj.value  [get: d; set: -]</code></li>
     <li><code>obj.saturation  [get: d; set: -]</code></li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>(note: <code>Color_Chooser</code> does not inherit the methods and properties of
@@ -725,7 +725,7 @@ following values:</p>
 <code>Fl_Group</code>!)</p>
 
 
-<a name="input_choice" id="input_choice"></a>
+<a name="Input_Choice" id="Input_Choice"></a>
 <h3><code>Input_Choice</code>:</h3>
 
 <ul>
@@ -735,7 +735,7 @@ following values:</p>
     <li><code>obj:clear()</code></li>
     <li><code>obj:clear_changed()</code></li>
     <li><code>obj:set_changed()</code></li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.input  [get: u; set: -]</code></li>
     <li><code>obj.value  [get: ns; set: nis]</code></li>
     <li><code>obj.changed  [get: b; set: -]</code></li>
@@ -744,7 +744,7 @@ following values:</p>
     <li><code>obj.textsize  [get: i; set: i]</code></li>
     <li><code>obj.textcolor  [get: u; set: iu]</code></li>
     <li><code>obj.menubutton  [get: u; set: -]</code></li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>(note: <code>Input_Choice</code> does not inherit the methods and properties of
@@ -752,19 +752,19 @@ following values:</p>
 <code>Fl_Group</code>!)</p>
 
 
-<a name="pack" id="pack"></a>
+<a name="Pack" id="Pack"></a>
 <h3><code>Pack</code>:</h3>
 
 <ul>
     <li><code>fl.Pack( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Pack( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#group"><code>Group</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.type  [get: s; set: s]</code></li>
     <li><code>obj.spacing  [get: i; set: i]</code></li>
     <li><code>obj.horizontal  [get: b; set: -]</code></li>
-    <li>properties defined for the <a href="#group"><code>Group</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>The <code>type</code> property of pack widgets can be set to one of the following
@@ -776,7 +776,7 @@ values:</p>
 </ul>
 
 
-<a name="scroll" id="scroll"></a>
+<a name="Scroll" id="Scroll"></a>
 <h3><code>Scroll</code>:</h3>
 
 <ul>
@@ -784,16 +784,16 @@ values:</p>
     <li><code>fl.Scroll( t ) ==&gt; u</code> (table constructor syntax)</li>
     <li><code>obj:clear()</code></li>
     <li><code>obj:scroll_to( i, i )</code></li>
-    <li>methods defined for the <a href="#group"><code>Group</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.type  [get: s; set: s]</code></li>
     <li><code>obj.scrollbar  [get: u; set: -]</code></li>
     <li><code>obj.xposition  [get: i; set: -]</code></li>
     <li><code>obj.yposition  [get: i; set: -]</code></li>
     <li><code>obj.hscrollbar  [get: u; set: -]</code></li>
     <li><code>obj.scrollbar_size  [get: i; set: i]</code></li>
-    <li>properties defined for the <a href="#group"><code>Group</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>The <code>type</code> property of scroll widgets can be set to one of the
@@ -810,14 +810,14 @@ folloowing values to select which scrollbar(s) are shown:</p>
 </ul>
 
 
-<a name="spinner" id="spinner"></a>
+<a name="Spinner" id="Spinner"></a>
 <h3><code>Spinner</code>:</h3>
 
 <ul>
     <li><code>fl.Spinner( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Spinner( t ) ==&gt; u</code> (table constructor syntax)</li>
     <li><code>obj:range( d, d )</code></li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.step  [get: d; set: d]</code></li>
     <li><code>obj.type  [get: s; set: s]</code></li>
     <li><code>obj.color  [get: u; set: iu]</code></li>
@@ -828,7 +828,7 @@ folloowing values to select which scrollbar(s) are shown:</p>
     <li><code>obj.textfont  [get: s; set: is]</code></li>
     <li><code>obj.textsize  [get: i; set: i]</code></li>
     <li><code>obj.textcolor  [get: u; set: iu]</code></li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>(note: <code>Spinner</code> does not inherit the methods and properties of
@@ -844,37 +844,37 @@ following values:</p>
 </ul>
 
 
-<a name="tabs" id="tabs"></a>
+<a name="Tabs" id="Tabs"></a>
 <h3><code>Tabs</code>:</h3>
 
 <ul>
     <li><code>fl.Tabs( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Tabs( t ) ==&gt; u</code> (table constructor syntax)</li>
     <li><code>obj:client_area( ni ) ==&gt; i, i, i, i</code></li>
-    <li>methods defined for the <a href="#group"><code>Group</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.push  [get: u; set: u]</code></li>
     <li><code>obj.value  [get: u; set: u]</code></li>
-    <li>properties defined for the <a href="#group"><code>Group</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="tile" id="tile"></a>
+<a name="Tile" id="Tile"></a>
 <h3><code>Tile</code>:</h3>
 
 <ul>
     <li><code>fl.Tile( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Tile( t ) ==&gt; u</code> (table constructor syntax)</li>
     <li><code>obj:position( i, i, i, i )</code></li>
-    <li>methods defined for the <a href="#group"><code>Group</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
-    <li>properties defined for the <a href="#group"><code>Group</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="window" id="window"></a>
+<a name="Window" id="Window"></a>
 <h3><code>Window</code>:</h3>
 
 <ul>
@@ -893,8 +893,8 @@ following values:</p>
     <li><code>obj:set_override()</code></li>
     <li><code>obj:show( nt )</code></li>
     <li><code>obj:size_range( i, i, ni, ni, ni, ni, b )</code></li>
-    <li>methods defined for the <a href="#group"><code>Group</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>label  [get: s; set: s]</code></li>
     <li><code>modal  [get: b; set: b]</code></li>
     <li><code>shown  [get: b; set: -]</code></li>
@@ -910,12 +910,12 @@ following values:</p>
     <li><code>menu_window  [get: b; set: -]</code></li>
     <li><code>tooltip_window  [get: b; set: -]</code></li>
     <li><code>fullscreen_active  [get: b; set: -]</code></li>
-    <li>properties defined for the <a href="#group"><code>Group</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="wizard" id="wizard"></a>
+<a name="Wizard" id="Wizard"></a>
 <h3><code>Wizard</code>:</h3>
 
 <ul>
@@ -923,15 +923,15 @@ following values:</p>
     <li><code>fl.Wizard( t ) ==&gt; u</code> (table constructor syntax)</li>
     <li><code>obj:next()</code></li>
     <li><code>obj:prev()</code></li>
-    <li>methods defined for the <a href="#group"><code>Group</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.value  [get: u; set: u]</code></li>
-    <li>properties defined for the <a href="#group"><code>Group</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="input" id="input"></a>
+<a name="Input" id="Input"></a>
 <h3><code>Input</code>:</h3>
 
 <ul>
@@ -945,7 +945,7 @@ following values:</p>
     <li><code>obj:replace( i, i, ns ) ==&gt; b</code></li>
     <li><code>obj:size( i, i )</code></li>
     <li><code>obj:undo()</code></li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.mark  [get: i; set: i]</code></li>
     <li><code>obj.type  [get: s; set: s]</code></li>
     <li><code>obj.wrap  [get: b; set: b]</code></li>
@@ -961,7 +961,7 @@ following values:</p>
     <code>Fl_Input_::size()</code>)</li>
     <li><code>obj.cursor_color  [get: u; set: iu]</code></li>
     <li><code>obj.maximum_size  [get: i; set: i]</code></li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>The <code>type</code> property of input widgets can be set to one of the
@@ -981,23 +981,23 @@ following values:</p>
 </ul>
 
 
-<a name="file_input" id="file_input"></a>
+<a name="File_Input" id="File_Input"></a>
 <h3><code>File_Input</code>:</h3>
 
 <ul>
     <li><code>fl.File_Input( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.File_Input( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#input"><code>Input</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Input"><code>Input</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.value  [get: s; set: s]</code></li>
     <li><code>obj.down_box  [get: s; set: s]</code></li>
     <li><code>obj.errorcolor  [get: u; set: iu]</code></li>
-    <li>properties defined for the <a href="#input"><code>Input</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Input"><code>Input</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="menu" id="menu"></a>
+<a name="Menu" id="Menu"></a>
 <h3><code>Menu</code> (abstract, represents <code>Fl_Menu_</code>):</h3>
 
 <ul>
@@ -1058,44 +1058,44 @@ following values:</p>
 </ul>
 
 
-<a name="choice" id="choice"></a>
+<a name="Choice" id="Choice"></a>
 <h3><code>Choice</code>:</h3>
 
 <ul>
     <li><code>fl.Choice( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Choice( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#menu"><code>Menu</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Menu"><code>Menu</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.value  [get: i; set: i]</code></li>
-    <li>properties defined for the <a href="#menu"><code>Menu</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Menu"><code>Menu</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="menu_bar" id="menu_bar"></a>
+<a name="Menu_Bar" id="Menu_Bar"></a>
 <h3><code>Menu_Bar</code>:</h3>
 
 <ul>
     <li><code>fl.Menu_Bar( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Menu_Bar( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#menu"><code>Menu</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
-    <li>properties defined for the <a href="#menu"><code>Menu</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Menu"><code>Menu</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Menu"><code>Menu</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="menu_button" id="menu_button"></a>
+<a name="Menu_Button" id="Menu_Button"></a>
 <h3><code>Menu_Button</code>:</h3>
 
 <ul>
     <li><code>fl.Menu_Button( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Menu_Button( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#menu"><code>Menu</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Menu"><code>Menu</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.type  [get: s; set: s]</code></li>
-    <li>properties defined for the <a href="#menu"><code>Menu</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Menu"><code>Menu</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>The <code>type</code> property of menu button widgets can be set to one of the
@@ -1113,21 +1113,21 @@ following values to select the mouse button(s) that activate the menu:</p>
 </ul>
 
 
-<a name="progress" id="progress"></a>
+<a name="Progress" id="Progress"></a>
 <h3><code>Progress</code>:</h3>
 
 <ul>
     <li><code>fl.Progress( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Progress( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.value  [get: d; set: d]</code></li>
     <li><code>obj.maximum  [get: d; set: d]</code></li>
     <li><code>obj.minimum  [get: d; set: d]</code></li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="valuator" id="valuator"></a>
+<a name="Valuator" id="Valuator"></a>
 <h3><code>Valuator</code> (abstract):</h3>
 
 <ul>
@@ -1145,36 +1145,36 @@ following values to select the mouse button(s) that activate the menu:</p>
 </ul>
 
 
-<a name="adjuster" id="adjuster"></a>
+<a name="Adjuster" id="Adjuster"></a>
 <h3><code>Adjuster</code>:</h3>
 
 <ul>
     <li><code>fl.Adjuster( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Adjuster( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.soft  [get: b; set: b]</code></li>
-    <li>properties defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="counter" id="counter"></a>
+<a name="Counter" id="Counter"></a>
 <h3><code>Counter</code>:</h3>
 
 <ul>
     <li><code>fl.Counter( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Counter( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.step  [get: d; set: d]</code></li>
     <li><code>obj.type  [get: s; set: s]</code></li>
     <li><code>obj.lstep  [get: -; set: d]</code></li>
     <li><code>obj.textfont  [get: s; set: is]</code></li>
     <li><code>obj.textsize  [get: i; set: i]</code></li>
     <li><code>obj.textcolor  [get: u; set: iu]</code></li>
-    <li>properties defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>The <code>type</code> property of counters can be set to one of the following
@@ -1186,20 +1186,20 @@ values:</p>
 </ul>
 
 
-<a name="dial" id="dial"></a>
+<a name="Dial" id="Dial"></a>
 <h3><code>Dial</code>:</h3>
 
 <ul>
     <li><code>fl.Dial( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Dial( t ) ==&gt; u</code> (table constructor syntax)</li>
     <li><code>obj:angles( i, i )</code></li>
-    <li>methods defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.type  [get: s; set: s]</code></li>
     <li><code>obj.angle1  [get: i; set: i]</code></li>
     <li><code>obj.angle2  [get: i; set: i]</code></li>
-    <li>properties defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>The <code>type</code> property of dials can be set to one of the following
@@ -1212,16 +1212,16 @@ values:</p>
 </ul>
 
 
-<a name="roller" id="roller"></a>
+<a name="Roller" id="Roller"></a>
 <h3><code>Roller</code>:</h3>
 
 <ul>
     <li><code>fl.Roller( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Roller( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
-    <li>properties defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>The <code>type</code> property of roller widgets can be set to one of the
@@ -1233,7 +1233,7 @@ following values:</p>
 </ul>
 
 
-<a name="slider" id="slider"></a>
+<a name="Slider" id="Slider"></a>
 <h3><code>Slider</code>:</h3>
 
 <ul>
@@ -1241,13 +1241,13 @@ following values:</p>
     <li><code>fl.Slider( t ) ==&gt; u</code> (table constructor syntax)</li>
     <li><code>obj:bounds( d, d )</code></li>
     <li><code>obj:scrollvalue( i, i, i, i ) ==&gt; i</code></li>
-    <li>methods defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.type  [get: s; set: s]</code></li>
     <li><code>obj.slider  [get: s; set: s]</code></li>
     <li><code>obj.slider_size  [get: d; set: d]</code></li>
-    <li>properties defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 <p>The <code>type</code> property of slider widgets can be set to one of the
@@ -1263,7 +1263,7 @@ following values:</p>
 </ul>
 
 
-<a name="scrollbar" id="scrollbar"></a>
+<a name="Scrollbar" id="Scrollbar"></a>
 <h3><code>Scrollbar</code>:</h3>
 
 <ul>
@@ -1271,43 +1271,43 @@ following values:</p>
     <li><code>fl.Scrollbar( t ) ==&gt; u</code> (table constructor syntax)</li>
     <li><code>obj:setvalue( i, i, i, i )</code> (corresponds to
     <code>Fl_Scrollbar::value(int, int, int, int)</code>)</li>
-    <li>methods defined for the <a href="#slider"><code>Slider</code></a> userdata type</li>
-    <li>methods defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Slider"><code>Slider</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.value  [get: i; set: i]</code></li>
     <li><code>obj.linesize  [get: i; set: i]</code></li>
-    <li>properties defined for the <a href="#slider"><code>Slider</code></a> userdata type</li>
-    <li>properties defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Slider"><code>Slider</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="value_slider" id="value_slider"></a>
+<a name="Value_Slider" id="Value_Slider"></a>
 <h3><code>Value_Slider</code>:</h3>
 
 <ul>
     <li><code>fl.Value_Slider( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Value_Slider( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#slider"><code>Slider</code></a> userdata type</li>
-    <li>methods defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Slider"><code>Slider</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.textfont  [get: s; set: is]</code></li>
     <li><code>obj.textsize  [get: i; set: i]</code></li>
     <li><code>obj.textcolor  [get: u; set: iu]</code></li>
-    <li>properties defined for the <a href="#slider"><code>Slider</code></a> userdata type</li>
-    <li>properties defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Slider"><code>Slider</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="value_input" id="value_input"></a>
+<a name="Value_Input" id="Value_Input"></a>
 <h3><code>Value_Input</code>:</h3>
 
 <ul>
     <li><code>fl.Value_Input( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Value_Input( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.soft  [get: b; set: b]</code></li>
     <li><code>obj.input  [get: u; set: -]</code></li>
     <li><code>obj.shortcut  [get: u; set: isu]</code></li>
@@ -1315,29 +1315,29 @@ following values:</p>
     <li><code>obj.textsize  [get: i; set: i]</code></li>
     <li><code>obj.textcolor  [get: u; set: iu]</code></li>
     <li><code>obj.cursor_color  [get: u; set: iu]</code></li>
-    <li>properties defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="value_output" id="value_output"></a>
+<a name="Value_Output" id="Value_Output"></a>
 <h3><code>Value_Output</code>:</h3>
 
 <ul>
     <li><code>fl.Value_Output( i, i, i, i, ns ) ==&gt; u</code></li>
     <li><code>fl.Value_Output( t ) ==&gt; u</code> (table constructor syntax)</li>
-    <li>methods defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>methods defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.soft  [get: b; set: b]</code></li>
     <li><code>obj.textfont  [get: s; set: is]</code></li>
     <li><code>obj.textsize  [get: i; set: i]</code></li>
     <li><code>obj.textcolor  [get: u; set: iu]</code></li>
-    <li>properties defined for the <a href="#valuator"><code>Valuator</code></a> userdata type</li>
-    <li>properties defined for the <a href="#widget"><code>Widget</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Valuator"><code>Valuator</code></a> userdata type</li>
+    <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
 
 
-<a name="functions" id="functions"></a>
+<a name="Functions" id="Functions"></a>
 <h3>Additional module functions:</h3>
 
 <ul>
