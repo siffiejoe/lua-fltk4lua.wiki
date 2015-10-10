@@ -2,7 +2,7 @@
 -- amalgamate and render the markdown wiki pages as a single HTML file
 
 -- some variables you might want to tweak:
-local TITLE = "FLTK4Lua" -- title of the resulting HTML file
+local TITLE = "fltk4lua" -- title of the resulting HTML file
 local MAIN = "Home" -- starting page of the wiki
 local OUT = "index.html" -- output HTML file name
 
@@ -47,9 +47,9 @@ local header = [[
   <title>]]..TITLE..[[</title>
   <style type="text/css">
 body {
-  margin: 0px;
+  margin: 30px;
   padding: 0px;
-  font-size: 15px;
+  font-size: 17px;
   font-family: arial,helvetica,geneva,sans-serif;
 }
 p, pre, blockquote {
@@ -58,7 +58,7 @@ p, pre, blockquote {
 }
 h1 {
   text-align: center;
-  font-size: 32px;
+  font-size: 36px;
   font-weight: bold;
 }
 h2, h3, h4, h5, h6 {
@@ -69,7 +69,7 @@ h2, h3, h4, h5, h6 {
   font-weight: normal;
 }
 h2 {
-  font-size: 24px;
+  font-size: 26px;
   font-weight: bold;
 }
 h3 {
@@ -77,15 +77,9 @@ h3 {
 }
 h4 {
   font-size: 20px;
-}
-h5 {
-  font-size: 18px;
-}
-h6 {
-  font-size: 16px;
   font-weight: bold;
 }
-:target + h3 {
+:target + h2, :target + h3 {
   padding: 2px 40px 2px 40px;
   border: solid #A0A0A0 2px;
   border-radius: 8px;
