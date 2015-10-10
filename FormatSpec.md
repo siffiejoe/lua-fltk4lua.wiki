@@ -18,7 +18,7 @@ format:
     Usually such functions are listed multiple times with different
     prototypes.
 *   Sometimes (groups of) optional arguments are explicitly marked
-    using square brackes.
+    using square brackets.
 
 If a function and a property have the same name, the function always
 takes precedence, and methods/properties defined on the sub-class take
