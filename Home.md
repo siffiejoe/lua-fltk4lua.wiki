@@ -6,12 +6,12 @@ this C++ toolkit, which allows you to create GUIs from within Lua
 scripts.
 
 **fltk4lua** is available via the [LuaRocks package manager][2]. For
-details about building/installing the module see [here](building).
+details about building/installing the module see [here](Building).
 
 Although FLTK is a small GUI toolkit, it still has many classes and
 functions. **fltk4lua** currently exports more than 50 different
 userdata types and hundreds of C++ functions. Fortunately the Lua API
-is [very close to the C++ API](luavscpp), so you can use the
+is [very close to the C++ API](LuavsCpp), so you can use the
 [official FLTK documentation][3], and look at the Lua examples in the
 repository, or at the source code.
 
@@ -21,51 +21,51 @@ repository, or at the source code.
 
 However, here is a list of userdata types/functions/properties that
 are available in Lua. The format of the listing (especially the
-function prototypes) is specified [here](formatspec).
+function prototypes) is specified [here](FormatSpec).
 
-*   [`Image` (abstract)](image)
-*   [`Shared_Image`](shared_image)
-*   [`Widget` (abstract)](widget)
-*   [`Box`](box)
-*   [`Button`](button)
-*   [`Light_Button`](light_button)
-*   [`Check_Button`](check_button)
-*   [`Repeat_Button`](repeat_button)
-*   [`Return_Button`](return_button)
-*   [`Round_Button`](round_button)
-*   [`Chart`](chart)
-*   [`Clock_Output`](clock_output)
-*   [`Clock`](clock)
-*   [`Group`](group)
-*   [`Browser_` (abstract)](browser_)
-*   [`Browser`](browser)
-*   [`File_Browser`](file_browser)
-*   [`Check_Browser`](check_browser)
-*   [`Color_Chooser`](color_chooser)
-*   [`Input_Choice`](input_choice)
-*   [`Pack`](pack)
-*   [`Scroll`](scroll)
-*   [`Spinner`](spinner)
-*   [`Tabs`](tabs)
-*   [`Tile`](tile)
-*   [`Window`](window)
-*   [`Wizard`](wizard)
-*   [`Input`](input)
-*   [`File_Input`](file_input)
-*   [`Menu` (abstract)](menu)
-*   [`Choice`](choice)
-*   [`Menu_Bar`](menu_bar)
-*   [`Menu_Button`](menu_button)
-*   [`Progress`](progress)
-*   [`Valuator` (abstract)](valuator)
-*   [`Adjuster`](adjuster)
-*   [`Counter`](counter)
-*   [`Dial`](dial)
-*   [`Roller`](roller)
-*   [`Slider`](slider)
-*   [`Scrollbar`](scrollbar)
-*   [`Value_Slider`](value_slider)
-*   [`Value_Input`](value_input)
-*   [`Value_Output`](value_output)
-*   [additional module functions](functions)
+*   [`Image` (abstract)](Image)
+*   [`Shared_Image`](Shared_Image)
+*   [`Widget` (abstract)](Widget)
+*   [`Box`](Box)
+*   [`Button`](Button)
+*   [`Light_Button`](Light_Button)
+*   [`Check_Button`](Check_Button)
+*   [`Repeat_Button`](Repeat_Button)
+*   [`Return_Button`](Return_Button)
+*   [`Round_Button`](Round_Button)
+*   [`Chart`](Chart)
+*   [`Clock_Output`](Clock_Output)
+*   [`Clock`](Clock)
+*   [`Group`](Group)
+*   [`Browser_` (abstract)](Browser_)
+*   [`Browser`](Browser)
+*   [`File_Browser`](File_Browser)
+*   [`Check_Browser`](Check_Browser)
+*   [`Color_Chooser`](Color_Chooser)
+*   [`Input_Choice`](Input_Choice)
+*   [`Pack`](Pack)
+*   [`Scroll`](Scroll)
+*   [`Spinner`](Spinner)
+*   [`Tabs`](Tabs)
+*   [`Tile`](Tile)
+*   [`Window`](Window)
+*   [`Wizard`](Wizard)
+*   [`Input`](Input)
+*   [`File_Input`](File_Input)
+*   [`Menu` (abstract)](Menu)
+*   [`Choice`](Choice)
+*   [`Menu_Bar`](Menu_Bar)
+*   [`Menu_Button`](Menu_Button)
+*   [`Progress`](Progress)
+*   [`Valuator` (abstract)](Valuator)
+*   [`Adjuster`](Adjuster)
+*   [`Counter`](Counter)
+*   [`Dial`](Dial)
+*   [`Roller`](Roller)
+*   [`Slider`](Slider)
+*   [`Scrollbar`](Scrollbar)
+*   [`Value_Slider`](Value_Slider)
+*   [`Value_Input`](Value_Input)
+*   [`Value_Output`](Value_Output)
+*   [additional module functions](Functions)
 
