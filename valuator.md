@@ -1,0 +1,14 @@
+### `Valuator` (abstract):
+
+*   `obj:bounds( d, d )`
+*   `obj:clamp( d ) ==> d`
+*   `obj:format() ==> s`
+*   `obj:increment( d, i ) ==> d`
+*   `obj:range( d, d )`
+*   `obj:round( d ) ==> d`
+*   `obj.step  [get: d; set: d]`
+*   `obj.value  [get: d; set: d]`
+*   `obj.maximum  [get: d; set: d]`
+*   `obj.minimum  [get: d; set: d]`
+*   `obj.precision  [get: -; set: i]`
+

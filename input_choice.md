@@ -1,0 +1,23 @@
+### `Input_Choice`:
+
+*   `fl.Input_Choice( i, i, i, i, ns ) ==> u`
+*   `fl.Input_Choice( t ) ==> u` (table constructor syntax)
+*   `obj:add( s )`
+*   `obj:clear()`
+*   `obj:clear_changed()`
+*   `obj:set_changed()`
+*   methods defined for the [`Widget`](widget) userdata type
+*   `obj.input  [get: u; set: -]`
+*   `obj.value  [get: ns; set: nis]`
+*   `obj.changed  [get: b; set: -]`
+*   `obj.down_box  [get: s; set: s]`
+*   `obj.textfont  [get: s; set: is]`
+*   `obj.textsize  [get: i; set: i]`
+*   `obj.textcolor  [get: u; set: iu]`
+*   `obj.menubutton  [get: u; set: -]`
+*   properties defined for the [`Widget`](widget) userdata type
+
+(note: `Input_Choice` does not inherit the methods and properties of
+`Group`, although `Fl_Input_Choice` is implemented as a sub-class of
+`Fl_Group`!)
+
