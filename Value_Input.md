@@ -1,5 +1,12 @@
 ### `Value_Input`:
 
+Corresponds to:
+[`Fl_Value_Input`](http://www.fltk.org/doc-1.3/classFl__Value__Input.html)
+
+Inherits from:
+[`Valuator`](Valuator),
+[`Widget`](Widget)
+
 *   `fl.Value_Input( i, i, i, i, ns ) ==> u`
 *   `fl.Value_Input( t ) ==> u` (table constructor syntax)
 *   methods defined for the [`Valuator`](Valuator) userdata type

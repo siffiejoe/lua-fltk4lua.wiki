@@ -1,5 +1,12 @@
 ### `Counter`:
 
+Corresponds to:
+[`Fl_Counter`](http://www.fltk.org/doc-1.3/classFl__Counter.html)
+
+Inherits from:
+[`Valuator`](Valuator),
+[`Widget`](Widget)
+
 *   `fl.Counter( i, i, i, i, ns ) ==> u`
 *   `fl.Counter( t ) ==> u` (table constructor syntax)
 *   methods defined for the [`Valuator`](Valuator) userdata type

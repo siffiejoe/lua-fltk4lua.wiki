@@ -14,11 +14,13 @@ of your Lua source file):
 *   The remaining `enum`s/macros are available as userdata, so that
     you can combine them using bitwise operators (in Lua 5.3) or the
     following alternative operators:
-    *   `local a = fl.ALIGN_TOP + fl.ALIGN_LEFT` instead of `Fl_Align
-        a = FL_ALIGN_TOP | FL_ALIGN_LEFT;`
-    *   `local a = b - fl.ALIGN_LEFT` instead of `Fl_Align a = b &
-        (~FL_ALIGN_LEFT);` and
-    *   `if a( fl.ALIGN_TOP ) then` instead of `if( a & FL_ALIGN_TOP )`.
+    *   `local a = fl.ALIGN_TOP + fl.ALIGN_LEFT` instead of
+        `Fl_Align a = FL_ALIGN_TOP | FL_ALIGN_LEFT;`
+    *   `local a = b - fl.ALIGN_LEFT` instead of
+        `Fl_Align a = b & (~FL_ALIGN_LEFT);` and
+    *   `if a( fl.ALIGN_TOP ) then` instead of `if( a & FL_ALIGN_TOP )`
+        (more specifically it's `!(~a & FL_ALIGN_TOP)`, but that only
+        matters when multiple bits are set in the right-hand-side).
 *   C++ method calls are translated to Lua properties whenever
     possible, so use
     *   `b.box = "FL_UP_BOX"` instead of `b->box( FL_UP_BOX );` and
@@ -28,7 +30,7 @@ of your Lua source file):
     versa).
 *   Output parameters end up as (multiple) return values.
 *   The menu interface is a bit different, though, as it is completely
-    index based, and the Fl_Menu_Items are not exposed as userdata.
+    index based, and the `Fl_Menu_Item`s are not exposed as userdata.
     Instead there are extra methods on the widget that contains the
     menu items.
 

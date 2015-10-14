@@ -1,5 +1,11 @@
 ### `Chart`:
 
+Corresponds to:
+[`Fl_Chart`](http://www.fltk.org/doc-1.3/classFl__Chart.html)
+
+Inherits from:
+[`Widget`](Widget)
+
 *   `fl.Chart( i, i, i, i, ns ) ==> u`
 *   `fl.Chart( t ) ==> u` (table constructor syntax)
 *   `obj:add( d, ns, niu )`

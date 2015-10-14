@@ -1,5 +1,12 @@
 ### `Input`:
 
+Corresponds to:
+[`Fl_Input`](http://www.fltk.org/doc-1.3/classFl__Input.html),
+[`Fl_Input_`](http://www.fltk.org/doc-1.3/classFl__Input__.html)
+
+Inherits from:
+[`Widget`](Widget)
+
 *   `fl.Input( i, i, i, i, ns ) ==> u`
 *   `fl.Input( t ) ==> u` (table constructor syntax)
 *   `obj:copy( i ) ==> b`

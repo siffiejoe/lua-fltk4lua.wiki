@@ -1,5 +1,11 @@
 ### `Progress`:
 
+Corresponds to:
+[`Fl_Progress`](http://www.fltk.org/doc-1.3/classFl__Progress.html)
+
+Inherits from:
+[`Widget`](Widget)
+
 *   `fl.Progress( i, i, i, i, ns ) ==> u`
 *   `fl.Progress( t ) ==> u` (table constructor syntax)
 *   methods defined for the [`Widget`](Widget) userdata type

@@ -1,5 +1,13 @@
 ### `Scrollbar`:
 
+Corresponds to:
+[`Fl_Scrollbar`](http://www.fltk.org/doc-1.3/classFl__Scrollbar.html)
+
+Inherits from:
+[`Slider`](Slider),
+[`Valuator`](Valuator),
+[`Widget`](Widget)
+
 *   `fl.Scrollbar( i, i, i, i, ns ) ==> u`
 *   `fl.Scrollbar( t ) ==> u` (table constructor syntax)
 *   `obj:setvalue( i, i, i, i )` (corresponds to

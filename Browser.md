@@ -1,5 +1,12 @@
 ### `Browser`:
 
+Corresponds to:
+[`Fl_Browser`](http://www.fltk.org/doc-1.3/classFl__Browser.html)
+
+Inherits from:
+[`Browser_`](Browser_),
+[`Widget`](Widget)
+
 *   `fl.Browser( i, i, i, i, ns ) ==> u`
 *   `fl.Browser( t ) ==> u` (table constructor syntax)
 *   `obj:add( ns )`

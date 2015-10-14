@@ -1,5 +1,11 @@
 ### `Color_Chooser`:
 
+Corresponds to:
+[`Fl_Color_Chooser`](http://www.fltk.org/doc-1.3/classFl__Color__Chooser.html)
+
+Inherits from:
+[`Widget`](Widget)
+
 *   `fl.Color_Chooser( i, i, i, i, ns ) ==> u`
 *   `fl.Color_Chooser( t ) ==> u` (table constructor syntax)
 *   `obj:rgb( d, d, d ) ==> b`

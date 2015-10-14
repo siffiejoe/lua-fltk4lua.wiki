@@ -1,5 +1,12 @@
 ### `Menu_Button`:
 
+Corresponds to:
+[`Fl_Menu_Button`](http://www.fltk.org/doc-1.3/classFl__Menu__Button.html)
+
+Inherits from:
+[`Menu`](Menu),
+[`Widget`](Widget)
+
 *   `fl.Menu_Button( i, i, i, i, ns ) ==> u`
 *   `fl.Menu_Button( t ) ==> u` (table constructor syntax)
 *   methods defined for the [`Menu`](Menu) userdata type

@@ -1,4 +1,8 @@
-### `Menu` (abstract, represents `Fl_Menu_`):
+### `Menu` (abstract):
+
+Corresponds to:
+[`Fl_Menu_`](http://www.fltk.org/doc-1.3/classFl__Menu__.html),
+[`Fl_Menu_Item`](http://www.fltk.org/doc-1.3/structFl__Menu__Item.html)
 
 *   `obj:add( s, nisu, nf, na, nu ) ==> i`
 *   `obj:clear()`

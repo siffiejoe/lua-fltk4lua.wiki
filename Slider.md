@@ -1,5 +1,12 @@
 ### `Slider`:
 
+Corresponds to:
+[`Fl_Slider`](http://www.fltk.org/doc-1.3/classFl__Slider.html)
+
+Inherits from:
+[`Valuator`](Valuator),
+[`Widget`](Widget)
+
 *   `fl.Slider( i, i, i, i, ns ) ==> u`
 *   `fl.Slider( t ) ==> u` (table constructor syntax)
 *   `obj:bounds( d, d )`

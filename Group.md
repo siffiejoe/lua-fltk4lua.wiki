@@ -1,5 +1,11 @@
 ### `Group`:
 
+Corresponds to:
+[`Fl_Group`](http://www.fltk.org/doc-1.3/classFl__Group.html)
+
+Inherits from:
+[`Widget`](Widget)
+
 *   `fl.Group( i, i, i, i, ns ) ==> u`
 *   `fl.Group( t ) ==> u` (table constructor syntax)
 *   `fl.Group.current() ==> nu`
