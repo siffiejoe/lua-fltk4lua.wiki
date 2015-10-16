@@ -30,5 +30,7 @@
 *   `fl.input( s, ns ) ==> ns`
 *   `fl.message( s )`
 *   `fl.password( s, ns ) ==> ns`
+*   `fl.message_hotspot( b )`
+*   `fl.message_hotspot() ==> b`
 
 
