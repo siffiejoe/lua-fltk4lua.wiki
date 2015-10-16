@@ -12,7 +12,7 @@ Inherits from:
 *   `obj:add( ns )`
 *   `obj:clear()`
 *   `obj:displayed( i ) ==> b`
-*   `obj:hide( ni )`
+*   `obj:hide( [ i ] )`
 *   `obj:insert( i, ns )`
 *   `obj:load( s ) ==> b / (n, s, i)`
 *   `obj:make_visible( i )`
@@ -20,7 +20,7 @@ Inherits from:
 *   `obj:remove( i )`
 *   `obj:select( i ) ==> b`
 *   `obj:selected( i ) ==> b`
-*   `obj:show( ni )`
+*   `obj:show( [ i ] )`
 *   `obj:size( i, i )`
 *   `obj:swap( i, i )`
 *   `obj:text( i ) ==> ns`
