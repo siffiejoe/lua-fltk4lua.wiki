@@ -1,5 +1,11 @@
 ### `Spinner`:
 
+Corresponds to:
+[`Fl_Spinner`](http://www.fltk.org/doc-1.3/classFl__Spinner.html)
+
+Inherits from:
+[`Widget`](Widget)
+
 *   `fl.Spinner( i, i, i, i, ns ) ==> u`
 *   `fl.Spinner( t ) ==> u` (table constructor syntax)
 *   `obj:range( d, d )`

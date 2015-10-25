@@ -1,5 +1,8 @@
 ### `Browser_` (abstract):
 
+Corresponds to:
+[`Fl_Browser_`](http://www.fltk.org/doc-1.3/classFl__Browser__.html)
+
 *   `obj:deselect( b ) ==> b`
 *   `obj:scrollbar_left()`
 *   `obj:scrollbar_right()`

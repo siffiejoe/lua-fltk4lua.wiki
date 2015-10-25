@@ -1,11 +1,18 @@
 ### `Browser`:
 
+Corresponds to:
+[`Fl_Browser`](http://www.fltk.org/doc-1.3/classFl__Browser.html)
+
+Inherits from:
+[`Browser_`](Browser_),
+[`Widget`](Widget)
+
 *   `fl.Browser( i, i, i, i, ns ) ==> u`
 *   `fl.Browser( t ) ==> u` (table constructor syntax)
 *   `obj:add( ns )`
 *   `obj:clear()`
 *   `obj:displayed( i ) ==> b`
-*   `obj:hide( ni )`
+*   `obj:hide( [ i ] )`
 *   `obj:insert( i, ns )`
 *   `obj:load( s ) ==> b / (n, s, i)`
 *   `obj:make_visible( i )`
@@ -13,7 +20,7 @@
 *   `obj:remove( i )`
 *   `obj:select( i ) ==> b`
 *   `obj:selected( i ) ==> b`
-*   `obj:show( ni )`
+*   `obj:show( [ i ] )`
 *   `obj:size( i, i )`
 *   `obj:swap( i, i )`
 *   `obj:text( i ) ==> ns`

@@ -1,5 +1,12 @@
 ### `Wizard`:
 
+Corresponds to:
+[`Fl_Wizard`](http://www.fltk.org/doc-1.3/classFl__Wizard.html)
+
+Inherits from:
+[`Group`](Group),
+[`Widget`](Widget)
+
 *   `fl.Wizard( i, i, i, i, ns ) ==> u`
 *   `fl.Wizard( t ) ==> u` (table constructor syntax)
 *   `obj:next()`

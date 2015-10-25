@@ -1,5 +1,11 @@
 ### `Clock_Output`:
 
+Corresponds to:
+[`Fl_Clock_Output`](http://www.fltk.org/doc-1.3/classFl__Clock__Output.html)
+
+Inherits from:
+[`Widget`](Widget)
+
 *   `fl.Clock_Output( i, i, i, i, ns ) ==> u`
 *   `fl.Clock_Output( t ) ==> u` (table constructor syntax)
 *   `obj:setvalue( i, i, i )` (corresponds to

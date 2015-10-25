@@ -1,5 +1,11 @@
 ### `Button`:
 
+Corresponds to:
+[`Fl_Button`](http://www.fltk.org/doc-1.3/classFl__Button.html)
+
+Inherits from:
+[`Widget`](Widget)
+
 *   `fl.Button( i, i, i, i, ns ) ==> u`
 *   `fl.Button( t ) ==> u` (table constructor syntax)
 *   `obj:clear() ==> b`

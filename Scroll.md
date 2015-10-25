@@ -1,5 +1,12 @@
 ### `Scroll`:
 
+Corresponds to:
+[`Fl_Scroll`](http://www.fltk.org/doc-1.3/classFl__Scroll.html)
+
+Inherits from:
+[`Group`](Group),
+[`Widget`](Widget)
+
 *   `fl.Scroll( i, i, i, i, ns ) ==> u`
 *   `fl.Scroll( t ) ==> u` (table constructor syntax)
 *   `obj:clear()`

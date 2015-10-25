@@ -1,5 +1,12 @@
 ### `Check_Browser`:
 
+Corresponds to:
+[`Fl_Check_Browser`](http://www.fltk.org/doc-1.3/classFl__Check__Browser.html)
+
+Inherits from:
+[`Browser_`](Browser_),
+[`Widget`](Widget)
+
 *   `fl.Check_Browser( i, i, i, i, ns ) ==> u`
 *   `fl.Check_Browser( t ) ==> u` (table constructor syntax)
 *   `obj:add( ns, b )`

@@ -1,5 +1,12 @@
 ### `Tabs`:
 
+Corresponds to:
+[`Fl_Tabs`](http://www.fltk.org/doc-1.3/classFl__Tabs.html)
+
+Inherits from:
+[`Group`](Group),
+[`Widget`](Widget)
+
 *   `fl.Tabs( i, i, i, i, ns ) ==> u`
 *   `fl.Tabs( t ) ==> u` (table constructor syntax)
 *   `obj:client_area( ni ) ==> i, i, i, i`

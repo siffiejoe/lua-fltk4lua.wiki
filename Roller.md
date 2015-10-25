@@ -1,5 +1,12 @@
 ### `Roller`:
 
+Corresponds to:
+[`Fl_Roller`](http://www.fltk.org/doc-1.3/classFl__Roller.html)
+
+Inherits from:
+[`Valuator`](Valuator),
+[`Widget`](Widget)
+
 *   `fl.Roller( i, i, i, i, ns ) ==> u`
 *   `fl.Roller( t ) ==> u` (table constructor syntax)
 *   methods defined for the [`Valuator`](Valuator) userdata type

@@ -1,5 +1,12 @@
 ### `Pack`:
 
+Corresponds to:
+[`Fl_Pack`](http://www.fltk.org/doc-1.3/classFl__Pack.html)
+
+Inherits from:
+[`Group`](Group),
+[`Widget`](Widget)
+
 *   `fl.Pack( i, i, i, i, ns ) ==> u`
 *   `fl.Pack( t ) ==> u` (table constructor syntax)
 *   methods defined for the [`Group`](Group) userdata type

@@ -1,5 +1,12 @@
 ### `Dial`:
 
+Corresponds to:
+[`Fl_Dial`](http://www.fltk.org/doc-1.3/classFl__Dial.html)
+
+Inherits from:
+[`Valuator`](Valuator),
+[`Widget`](Widget)
+
 *   `fl.Dial( i, i, i, i, ns ) ==> u`
 *   `fl.Dial( t ) ==> u` (table constructor syntax)
 *   `obj:angles( i, i )`

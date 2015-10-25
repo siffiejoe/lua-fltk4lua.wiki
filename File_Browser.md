@@ -1,5 +1,13 @@
 ### `File_Browser`:
 
+Corresponds to:
+[`Fl_File_Browser`](http://www.fltk.org/doc-1.3/classFl__File__Browser.html)
+
+Inherits from:
+[`Browser`](Browser),
+[`Browser_`](Browser_),
+[`Widget`](Widget)
+
 *   `fl.File_Browser( i, i, i, i, ns ) ==> u`
 *   `fl.File_Browser( t ) ==> u` (table constructor syntax)
 *   `obj:load( s, s ) ==> b / (n, s, i)`

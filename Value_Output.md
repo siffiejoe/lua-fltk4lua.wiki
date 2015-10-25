@@ -1,5 +1,12 @@
 ### `Value_Output`:
 
+Corresponds to:
+[`Fl_Value_Output`](http://www.fltk.org/doc-1.3/classFl__Value__Output.html)
+
+Inherits from:
+[`Valuator`](Valuator),
+[`Widget`](Widget)
+
 *   `fl.Value_Output( i, i, i, i, ns ) ==> u`
 *   `fl.Value_Output( t ) ==> u` (table constructor syntax)
 *   methods defined for the [`Valuator`](Valuator) userdata type

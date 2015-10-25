@@ -1,5 +1,12 @@
 ### `Adjuster`:
 
+Corresponds to:
+[`Fl_Adjuster`](http://www.fltk.org/doc-1.3/classFl__Adjuster.html)
+
+Inherits from:
+[`Valuator`](Valuator),
+[`Widget`](Widget)
+
 *   `fl.Adjuster( i, i, i, i, ns ) ==> u`
 *   `fl.Adjuster( t ) ==> u` (table constructor syntax)
 *   methods defined for the [`Valuator`](Valuator) userdata type

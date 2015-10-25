@@ -1,5 +1,8 @@
 ### `Widget` (abstract):
 
+Corresponds to:
+[`Fl_Widget`](http://www.fltk.org/doc-1.3/classFl__Widget.html)
+
 *   `fl.Widget.label_shortcut( s ) ==> i`
 *   `obj:activate()`
 *   `obj:clear_changed()`

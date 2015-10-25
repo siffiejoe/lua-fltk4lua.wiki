@@ -1,5 +1,11 @@
 ### `Input_Choice`:
 
+Corresponds to:
+[`Fl_Input_Choice`](http://www.fltk.org/doc-1.3/classFl__Input__Choice.html)
+
+Inherits from:
+[`Widget`](Widget)
+
 *   `fl.Input_Choice( i, i, i, i, ns ) ==> u`
 *   `fl.Input_Choice( t ) ==> u` (table constructor syntax)
 *   `obj:add( s )`

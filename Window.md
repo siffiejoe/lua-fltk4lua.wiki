@@ -1,5 +1,12 @@
 ### `Window`:
 
+Corresponds to:
+[`Fl_Window`](http://www.fltk.org/doc-1.3/classFl__Window.html)
+
+Inherits from:
+[`Group`](Group),
+[`Widget`](Widget)
+
 *   `fl.Window( i, i, i, i, ns ) ==> u`
 *   `fl.Window( i, i, ns ) ==> u`
 *   `fl.Window( t ) ==> u` (table constructor syntax)
