@@ -715,7 +715,8 @@ the following values to select which scrollbars are shown:</p>
     <li><code>obj:swap( i, i )</code></li>
     <li><code>obj:text( i ) ==&gt; ns</code></li>
     <li><code>obj:text( i, s )</code></li>
-    <li><code>obj:visible( i ) ==&gt; b</code></li>
+    <li><code>obj:line_visible( i ) ==&gt; b</code> (corresponds to
+    <code>Fl_Browser::visible(int)</code>)</li>
     <li>methods defined for the <a href="#Browser_"><code>Browser_</code></a> userdata type</li>
     <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
     <li><code>obj.type  [get: s; set: s]</code></li>
@@ -1070,21 +1071,21 @@ following values:</p>
     <li><code>obj:size_range( i, i, ni, ni, ni, ni, b )</code></li>
     <li>methods defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
     <li>methods defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
-    <li><code>label  [get: s; set: s]</code></li>
-    <li><code>modal  [get: b; set: b]</code></li>
-    <li><code>shown  [get: b; set: -]</code></li>
-    <li><code>border  [get: b; set: -]</code></li>
-    <li><code>x_root  [get: i; set: -]</code></li>
-    <li><code>y_root  [get: i; set: -]</code></li>
-    <li><code>xclass  [get: s; set: s]</code></li>
-    <li><code>override  [get: b; set: -]</code></li>
-    <li><code>iconlabel  [get: s; set: s]</code></li>
-    <li><code>non_modal  [get: b; set: -]</code></li>
-    <li><code>decorated_h  [get: i; set: -]</code></li>
-    <li><code>decorated_w  [get: i; set: -]</code></li>
-    <li><code>menu_window  [get: b; set: -]</code></li>
-    <li><code>tooltip_window  [get: b; set: -]</code></li>
-    <li><code>fullscreen_active  [get: b; set: -]</code></li>
+    <li><code>obj.label  [get: s; set: s]</code></li>
+    <li><code>obj.modal  [get: b; set: b]</code></li>
+    <li><code>obj.shown  [get: b; set: -]</code></li>
+    <li><code>obj.border  [get: b; set: -]</code></li>
+    <li><code>obj.x_root  [get: i; set: -]</code></li>
+    <li><code>obj.y_root  [get: i; set: -]</code></li>
+    <li><code>obj.xclass  [get: s; set: s]</code></li>
+    <li><code>obj.override  [get: b; set: -]</code></li>
+    <li><code>obj.iconlabel  [get: s; set: s]</code></li>
+    <li><code>obj.non_modal  [get: b; set: -]</code></li>
+    <li><code>obj.decorated_h  [get: i; set: -]</code></li>
+    <li><code>obj.decorated_w  [get: i; set: -]</code></li>
+    <li><code>obj.menu_window  [get: b; set: -]</code></li>
+    <li><code>obj.tooltip_window  [get: b; set: -]</code></li>
+    <li><code>obj.fullscreen_active  [get: b; set: -]</code></li>
     <li>properties defined for the <a href="#Group"><code>Group</code></a> userdata type</li>
     <li>properties defined for the <a href="#Widget"><code>Widget</code></a> userdata type</li>
 </ul>
@@ -1140,7 +1141,8 @@ following values:</p>
     <li><code>obj.wrap  [get: b; set: b]</code></li>
     <li><code>obj.value  [get: s; set: s]</code></li>
     <li><code>obj.tab_nav  [get: b; set: b]</code></li>
-    <li><code>obj.position  [get: i; set: i]</code></li>
+    <li><code>obj.cursor_position  [get: i; set: i]</code> (corresponds to
+    <code>Fl_Input_::position(int [, int])</code>)</li>
     <li><code>obj.readonly  [get: b; set: b]</code></li>
     <li><code>obj.shortcut  [get: u; set: isu]</code></li>
     <li><code>obj.textfont  [get: s; set: is]</code></li>
