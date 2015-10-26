@@ -24,21 +24,21 @@ Inherits from:
 *   `obj:size_range( i, i, ni, ni, ni, ni, b )`
 *   methods defined for the [`Group`](Group) userdata type
 *   methods defined for the [`Widget`](Widget) userdata type
-*   `label  [get: s; set: s]`
-*   `modal  [get: b; set: b]`
-*   `shown  [get: b; set: -]`
-*   `border  [get: b; set: -]`
-*   `x_root  [get: i; set: -]`
-*   `y_root  [get: i; set: -]`
-*   `xclass  [get: s; set: s]`
-*   `override  [get: b; set: -]`
-*   `iconlabel  [get: s; set: s]`
-*   `non_modal  [get: b; set: -]`
-*   `decorated_h  [get: i; set: -]`
-*   `decorated_w  [get: i; set: -]`
-*   `menu_window  [get: b; set: -]`
-*   `tooltip_window  [get: b; set: -]`
-*   `fullscreen_active  [get: b; set: -]`
+*   `obj.label  [get: s; set: s]`
+*   `obj.modal  [get: b; set: b]`
+*   `obj.shown  [get: b; set: -]`
+*   `obj.border  [get: b; set: -]`
+*   `obj.x_root  [get: i; set: -]`
+*   `obj.y_root  [get: i; set: -]`
+*   `obj.xclass  [get: s; set: s]`
+*   `obj.override  [get: b; set: -]`
+*   `obj.iconlabel  [get: s; set: s]`
+*   `obj.non_modal  [get: b; set: -]`
+*   `obj.decorated_h  [get: i; set: -]`
+*   `obj.decorated_w  [get: i; set: -]`
+*   `obj.menu_window  [get: b; set: -]`
+*   `obj.tooltip_window  [get: b; set: -]`
+*   `obj.fullscreen_active  [get: b; set: -]`
 *   properties defined for the [`Group`](Group) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
 
