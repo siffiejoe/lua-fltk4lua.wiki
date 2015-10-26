@@ -23,7 +23,8 @@ Inherits from:
 *   `obj.wrap  [get: b; set: b]`
 *   `obj.value  [get: s; set: s]`
 *   `obj.tab_nav  [get: b; set: b]`
-*   `obj.position  [get: i; set: i]`
+*   `obj.cursor_position  [get: i; set: i]` (corresponds to
+    `Fl_Input_::position(int [, int])`)
 *   `obj.readonly  [get: b; set: b]`
 *   `obj.shortcut  [get: u; set: isu]`
 *   `obj.textfont  [get: s; set: is]`

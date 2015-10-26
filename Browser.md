@@ -25,7 +25,8 @@ Inherits from:
 *   `obj:swap( i, i )`
 *   `obj:text( i ) ==> ns`
 *   `obj:text( i, s )`
-*   `obj:visible( i ) ==> b`
+*   `obj:line_visible( i ) ==> b` (corresponds to
+    `Fl_Browser::visible(int)`)
 *   methods defined for the [`Browser_`](Browser_) userdata type
 *   methods defined for the [`Widget`](Widget) userdata type
 *   `obj.type  [get: s; set: s]`
