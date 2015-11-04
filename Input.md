@@ -23,8 +23,6 @@ Inherits from:
 *   `obj.wrap  [get: b; set: b]`
 *   `obj.value  [get: s; set: s]`
 *   `obj.tab_nav  [get: b; set: b]`
-*   `obj.cursor_position  [get: i; set: i]` (corresponds to
-    `Fl_Input_::position(int [, int])`)
 *   `obj.readonly  [get: b; set: b]`
 *   `obj.shortcut  [get: u; set: isu]`
 *   `obj.textfont  [get: s; set: is]`
@@ -34,6 +32,8 @@ Inherits from:
     `Fl_Input_::size()`)
 *   `obj.cursor_color  [get: u; set: iu]`
 *   `obj.maximum_size  [get: i; set: i]`
+*   `obj.cursor_position  [get: i; set: i]` (corresponds to
+    `Fl_Input_::position(int [, int])`)
 *   properties defined for the [`Widget`](Widget) userdata type
 
 The `type` property of input widgets can be set to one of the
