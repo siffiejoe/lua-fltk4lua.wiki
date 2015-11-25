@@ -32,5 +32,7 @@
 *   `fl.password( s, ns ) ==> ns`
 *   `fl.message_hotspot( b )`
 *   `fl.message_hotspot() ==> b`
+*   `fl.add_fd( i, f, nu )`
+*   `fl.remove_fd( i, nu )`
 
 
