@@ -14,7 +14,7 @@ Corresponds to:
 *   `obj:deactivate()`
 *   `obj:hide()`
 *   `obj:inside( nu ) ==> b`
-*   `obj:measure_label() ==> i, i`
+*   `obj:measure_label( ni ) ==> i, i`
 *   `obj:position( i, i )`
 *   `obj:redraw()`
 *   `obj:redraw_label()`
