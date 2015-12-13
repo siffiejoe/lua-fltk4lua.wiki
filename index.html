@@ -82,7 +82,9 @@ functions. <strong>fltk4lua</strong> currently exports more than 50 different
 userdata types and hundreds of C++ functions. Fortunately the Lua API
 is <a href="#LuavsCpp">very close to the C++ API</a>, so you can use the
 <a href="http://www.fltk.org/doc-1.3/index.html">official FLTK documentation</a>, and look at the Lua examples in the
-repository, or at the source code.</p>
+repository, or at the source code. There is also a <a href="#GettingStarted">Getting Started
+Guide</a>, which builds a simple GUI with <strong>fltk4lua</strong>
+and explains every step.</p>
 
 
 <p>However, here is a list of userdata types/functions/properties that
@@ -147,9 +149,10 @@ function prototypes) is specified <a href="#FormatSpec">here</a>.</p>
 5.3, for which the required include files have to be available. You
 will also need a C/C++ compiler (yes, one that actually can do both)
 and FLTK version 1.3 installed. On Unixes you can probably use the
-package manager for that (on Debian/Ubuntu it's <code>libfltk1.3-dev</code>). On
-Windows you will need to compile FLTK yourself (I have had success for
-both MinGW and MSVC++ Express 2010 using CMAKE).</p>
+package manager for that (on Debian/Ubuntu it's <code>libfltk1.3-dev</code>, in
+Homebrew it's plain <code>fltk</code>). On Windows you will need to compile FLTK
+yourself (I have had success for both MinGW and MSVC++ Express 2010
+using CMAKE).</p>
 
 <p>The supplied Makefile is configured for Lua 5.2 on a Debian/Ubuntu
 Linux system. For other Unixes or other Lua installs you will have to
@@ -256,6 +259,124 @@ of your Lua source file):</p>
 </ul>
 
 
+<a name="GettingStarted" id="GettingStarted"></a>
+<h2>Getting Started</h2>
+
+<p><strong>fltk4lua</strong> consists of a single C module that you can load via
+<code>require</code>:</p>
+
+<pre><code>local fl = require( "fltk4lua" )
+</code></pre>
+
+<p>FLTK is a GUI toolkit with its own event loop, which you can run using
+the <code>fl.run()</code> method. This method will process all events until the
+last <a href="#Window">Window</a> becomes hidden. This is also the preferred way
+of exiting an FLTK application.</p>
+
+<pre><code>local fl = require( "fltk4lua" )
+fl.run()  -- will return immediately, because there is no window
+</code></pre>
+
+<p>In addition to <code>fl.run()</code> there are functions that only handle a small
+amout of events (<code>fl.wait()</code> and <code>fl.check()</code>), so that you can
+integrate the FLTK event loop with some other event loop.</p>
+
+<p>For the application to show a GUI, you need to create and <code>show()</code> a
+window:</p>
+
+<pre><code>local fl = require( "fltk4lua" )
+local window = fl.Window( 340, 180, "Hello" )
+window:show( arg )  -- process certain command line flags
+fl.run()
+</code></pre>
+
+<p>The <code>fl.Window()</code> constructor takes the width and the height of the
+window in pixels, as well as an optional title as a string, and returns
+a window object.  Since the window is <code>show()</code>n, the <code>fl.run()</code> method
+will handle events until the window becomes invisible again. FLTK by
+default hides the current window when you press <code>ESC</code>, so this is one
+way to quit the example program above.</p>
+
+<p>All windows are derived from <a href="#Group">Group</a>, which means that they can
+contain child widgets. All widgets are automatically added to the last
+group object created until you call the <code>end_group()</code> method on the
+group object.</p>
+
+<pre><code>local fl = require( "fltk4lua" )
+local window = fl.Window( 340, 180, "Hello" )
+local box = fl.Box( 20, 40, 300, 100, "Hello World!" )
+window:end_group()
+window:show( arg )
+fl.run()
+</code></pre>
+
+<p>The constructors of all <a href="#Widget">Widget</a>s take the same arguments: the
+x and y coordinates of the top left corner, the width and height in
+pixels, and an optional label. In fact, since windows are regular
+widgets, the window constructor will accept those arguments as well. A
+<a href="#Box">Box</a> is one of the simplest widgets in FLTK. It is used only for
+visual effect:</p>
+
+<pre><code>local fl = require( "fltk4lua" )
+local window = fl.Window( 340, 180, "Hello" )
+local box = fl.Box( 20, 40, 300, 100, "Hello World!" )
+box.box = "FL_UP_BOX"
+box.labelfont = "FL_HELVETICA_BOLD_ITALIC"
+box.labelsize = 36
+box.labeltype = "FL_SHADOW_LABEL"
+window:end_group()
+window:show( arg )
+fl.run()
+</code></pre>
+
+<p>There is some syntax sugar for widget constructors which allows you to
+specify properties directly when creating the widget. And since
+widgets are added to the parent group automatically, you sometimes
+don't even need a variable for the widget object:</p>
+
+<pre><code>local fl = require( "fltk4lua" )
+local window = fl.Window( 340, 180, "Hello" )
+fl.Box{ 20, 40, 300, 100, "Hello World!",
+  box = "FL_UP_BOX", labelfont = "FL_HELVETICA_BOLD_ITALIC",
+  labelsize = 36, labeltype = "FL_SHADOW_LABEL"
+}
+window:end_group()
+window:show( arg )
+fl.run()
+</code></pre>
+
+<p>When something important happens with the GUI (like a button press
+for instance), FLTK will call a callback function on the target
+widget, passing the widget as first argument and a <code>user_data</code> value
+as the second argument (FLTK calls it <code>user_data</code>, it doesn't have to
+be a Lua userdata). Of course you can use a closure to have access to
+any Lua value in a local variable ...</p>
+
+<pre><code>local fl = require( "fltk4lua" )
+local window = fl.Window( 340, 210, "Hello" )
+fl.Box{ 20, 40, 300, 100, "Hello World!",
+  box = "FL_UP_BOX", labelfont = "FL_HELVETICA_BOLD_ITALIC",
+  labelsize = 36, labeltype = "FL_SHADOW_LABEL"
+}
+fl.Button{ 20, 150, 140, 30, "Print Me",
+  user_data = "some Lua value", callback = print
+}
+local btn = fl.Button( 180, 150, 140, 30, "Quit" )
+function btn:callback()
+  window:hide()  -- will cleanly exit the application
+end
+window:end_group()
+window:show( arg )
+fl.run()
+</code></pre>
+
+<p>This should get you started. You can take a look at the <a href="#Home">list of
+widgets</a> <strong>fltk4lua</strong> provides you with, and the properties and
+methods you can use.</p>
+
+<p>Have fun!</p>
+
+
 <a name="FormatSpec" id="FormatSpec"></a>
 <h2>Interface Format Spec</h2>
 
@@ -352,7 +473,7 @@ the sub-class take precedence over inherited ones.</p>
     <li><code>obj:deactivate()</code></li>
     <li><code>obj:hide()</code></li>
     <li><code>obj:inside( nu ) ==&gt; b</code></li>
-    <li><code>obj:measure_label() ==&gt; i, i</code></li>
+    <li><code>obj:measure_label( ni ) ==&gt; i, i</code></li>
     <li><code>obj:position( i, i )</code></li>
     <li><code>obj:redraw()</code></li>
     <li><code>obj:redraw_label()</code></li>
@@ -1697,6 +1818,8 @@ following values:</p>
     <li><code>fl.password( s, ns ) ==&gt; ns</code></li>
     <li><code>fl.message_hotspot( b )</code></li>
     <li><code>fl.message_hotspot() ==&gt; b</code></li>
+    <li><code>fl.add_fd( i, f, nu )</code></li>
+    <li><code>fl.remove_fd( i, nu )</code></li>
 </ul>
 
 
