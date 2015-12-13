@@ -4,9 +4,10 @@
 5.3, for which the required include files have to be available. You
 will also need a C/C++ compiler (yes, one that actually can do both)
 and FLTK version 1.3 installed. On Unixes you can probably use the
-package manager for that (on Debian/Ubuntu it's `libfltk1.3-dev`). On
-Windows you will need to compile FLTK yourself (I have had success for
-both MinGW and MSVC++ Express 2010 using CMAKE).
+package manager for that (on Debian/Ubuntu it's `libfltk1.3-dev`, in
+Homebrew it's plain `fltk`). On Windows you will need to compile FLTK
+yourself (I have had success for both MinGW and MSVC++ Express 2010
+using CMAKE).
 
 The supplied Makefile is configured for Lua 5.2 on a Debian/Ubuntu
 Linux system. For other Unixes or other Lua installs you will have to
