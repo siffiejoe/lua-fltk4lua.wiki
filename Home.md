@@ -13,7 +13,9 @@ functions. **fltk4lua** currently exports more than 50 different
 userdata types and hundreds of C++ functions. Fortunately the Lua API
 is [very close to the C++ API](LuavsCpp), so you can use the
 [official FLTK documentation][3], and look at the Lua examples in the
-repository, or at the source code.
+repository, or at the source code. There is also a [Getting Started
+Guide](GettingStarted), which builds a simple GUI with **fltk4lua**
+and explains every step.
 
   [1]:  http://www.fltk.org/
   [2]:  http://luarocks.org/
