@@ -50,7 +50,8 @@ body {
   margin: 30px;
   padding: 0px;
   font-size: 17px;
-  font-family: arial,helvetica,geneva,sans-serif;
+  font-family: helvetica,geneva,sans-serif;
+  max-width: 50em;
 }
 p, pre, blockquote {
   margin-left: 20px;
