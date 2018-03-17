@@ -39,6 +39,7 @@ Inherits from:
 *   `obj.menu_window  [get: b; set: -]`
 *   `obj.tooltip_window  [get: b; set: -]`
 *   `obj.fullscreen_active  [get: b; set: -]`
+*   `obj.xid  [get: ui; set: -]`
 *   properties defined for the [`Group`](Group) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
 
