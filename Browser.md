@@ -14,7 +14,7 @@ Inherits from:
 *   `obj:displayed( int line# ) ==> bool`
 *   `obj:hide( [ int line# ] )`
 *   `obj:insert( int line#, *str newtext )`
-*   `obj:load( str filename ) ==> bool, *str (1 if OK, 0 on error w/ reason) `
+*   `obj:load( str filename ) ==> bool, *str` (1 if OK, 0 on error w/ reason)
 *   `obj:make_visible( int line# )`
 *   `obj:move( int to, int from )`
 *   `obj:remove( int line# )`
@@ -41,9 +41,9 @@ Inherits from:
 *   `obj.bottomline = int set line#`
 *   `obj.middleline ==> int get line#`
 *   `obj.middleline = int set line#`
-*   `obj.column_char ==> str get: default \t tab`
+*   `obj.column_char ==> str get` (default \t tab)
 *   `obj.column_char = str set`
-*   `obj.format_char ==> str get: default @`
+*   `obj.format_char ==> str get` (default @)
 *   `obj.format_char = str set`
 *   `obj.column_widths ==> table get`
 *   `obj.column_widths = table set`
