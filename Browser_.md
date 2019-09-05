@@ -3,22 +3,29 @@
 Corresponds to:
 [`Fl_Browser_`](http://www.fltk.org/doc-1.3/classFl__Browser__.html)
 
-*   `obj:deselect( b ) ==> b`
-*   `obj:scrollbar_left()`
-*   `obj:scrollbar_right()`
-*   `obj:sort( ns )`
-*   `obj.textfont  [get: s; set: is]`
-*   `obj.textsize  [get: i; set: i]`
-*   `obj.textcolor  [get: u; set: iu]`
-*   `obj.hposition  [get: i; set: i]`
-*   `obj.vposition  [get: i; set: i]` (corresponds to
-    `Fl_Browser_::position()`)
-*   `obj.has_scrollbar  [get: s; set: s]`
-*   `obj.scrollbar_size  [get: i; set: i]`
-*   `obj.scrollbar_width  [get: i; set: i]`
+*   `obj:deselect( *int docallbacks=0 ) ==> bool` (1 if state changed, else 0)
+*   `obj:scrollbar_left()` (moves vert scrollbar to left side of list)
+*   `obj:scrollbar_right()` (moves vert scrollbar to right side of list)
+*   `obj:sort( *str flag )` ( 'FL_SORT_ASCENDING' or 'FL_SORT_DESCENDING' )
+*   `obj.textfont ==> str textfont` get
+*   `obj.textfont = int|str textfont` set
+*   `obj.textsize ==> int textsize` get
+*   `obj.textsize = int textsize` set
+*   `obj.textcolor ==> userdata` get
+*   `obj.textcolor = int|userdata` set
+*   `obj.hposition ==> int pos` get
+*   `obj.hposition = int pos` set
+*   `obj.vposition ==> int pos` get
+*   `obj.vposition = pos` set (corresponds to `Fl_Browser_::position()`)
+*   `obj.has_scrollbar ==> str mode` (see below)
+*   `obj.has_scrollbar = str mode` (see below)
+*   `obj.scrollbar_size ==> int pixels` get
+*   `obj.scrollbar_size = int pixels` set
+*   `obj.scrollbar_width ==> int pixels` get (deprecated, use `obj.scrollbar_size` instead)
+*   `obj.scrollbar_width = int pixels` set (deprecated, use `obj.scrollbar_size =` instead)
 
 The `has_scrollbar` property of browser widgets can be set to one of
-the following values to select which scrollbars are shown:
+the following modes to select which scrollbars are shown:
 
 *   `"HORIZONTAL"`
 *   `"VERTICAL"`
