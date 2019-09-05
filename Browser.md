@@ -7,38 +7,46 @@ Inherits from:
 [`Browser_`](Browser_),
 [`Widget`](Widget)
 
-*   `fl.Browser( i, i, i, i, ns ) ==> u`
-*   `fl.Browser( t ) ==> u` (table constructor syntax)
-*   `obj:add( ns )`
+*   `fl.Browser( int X, int Y, int W, int H, *str title ) ==> userdata`
+*   `fl.Browser{ table } ==> userdata` (table constructor syntax)
+*   `obj:add( *str newtext )`
 *   `obj:clear()`
-*   `obj:displayed( i ) ==> b`
-*   `obj:hide( [ i ] )`
-*   `obj:insert( i, ns )`
-*   `obj:load( s ) ==> b / (n, s, i)`
-*   `obj:make_visible( i )`
-*   `obj:move( i, i )`
-*   `obj:remove( i )`
-*   `obj:select( i ) ==> b`
-*   `obj:selected( i ) ==> b`
-*   `obj:show( [ i ] )`
-*   `obj:size( i, i )`
-*   `obj:swap( i, i )`
-*   `obj:text( i ) ==> ns`
-*   `obj:text( i, s )`
-*   `obj:line_visible( i ) ==> b` (corresponds to
-    `Fl_Browser::visible(int)`)
+*   `obj:displayed( int line# ) ==> bool`
+*   `obj:hide( [ int line# ] )`
+*   `obj:insert( int line#, *str newtext )`
+*   `obj:load( str filename ) ==> bool, *str (1 if OK, 0 on error w/ reason) `
+*   `obj:make_visible( int line# )`
+*   `obj:move( int to, int from )`
+*   `obj:remove( int line# )`
+*   `obj:select( int line# ) ==> bool`
+*   `obj:selected( int line# ) ==> bool`
+*   `obj:show( [ int line# ] )`
+*   `obj:size( int W, int H )`
+*   `obj:swap( int line#A, int line#B )`
+*   `obj:text( int line# ) ==> *str label`
+*   `obj:text( int line#, str newtext )`
+*   `obj:line_visible( int line# ) ==> bool` (corresponds to
+    `Fl_Browser::visible(int line#)`)
 *   methods defined for the [`Browser_`](Browser_) userdata type
 *   methods defined for the [`Widget`](Widget) userdata type
-*   `obj.type  [get: s; set: s]`
-*   `obj.value  [get: i; set: i]`
-*   `obj.nitems  [get: i; set: -]` (corresponds to
+*   `obj.type ==> str get`
+*   `obj.type = str set`
+*   `obj.value ==> int get`
+*   `obj.value = int set`
+*   `obj.nitems ==> int lines` (corresponds to
     `Fl_Browser::size()`)
-*   `obj.topline  [get: i; set: i]`
-*   `obj.bottomline  [get: -; set: i]`
-*   `obj.middleline  [get: -; set: i]`
-*   `obj.column_char  [get: s; set: -]`
-*   `obj.format_char  [get: s; set: -]`
-*   `obj.column_widths  [get: t; set: t]`
+*   `obj.topline ==> int get line#`
+*   `obj.topline = int set line#`
+*   `obj.bottomline ==> int get line#`
+*   `obj.bottomline = int set line#`
+*   `obj.middleline ==> int get line#`
+*   `obj.middleline = int set line#`
+*   `obj.column_char ==> str get: default \t tab`
+*   `obj.column_char = str set`
+*   `obj.format_char ==> str get: default @`
+*   `obj.format_char = str set`
+*   `obj.column_widths ==> table get`
+*   `obj.column_widths = table set`
 *   properties defined for the [`Browser_`](Browser_) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
 
