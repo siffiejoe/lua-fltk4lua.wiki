@@ -12,7 +12,8 @@ Inherits from:
 *   `obj:add( *str newtext )`
 *   `obj:clear()`
 *   `obj:displayed( int line# ) ==> bool`
-*   `obj:hide( [ int line# ] )`
+*   `obj:hide()` (hide entire browser)
+*   `obj:hide( int line# )` (hide line)
 *   `obj:insert( int line#, *str newtext )`
 *   `obj:load( str filename ) ==> bool, *str` (1 if OK, 0 on error w/ reason)
 *   `obj:make_visible( int line# )`
@@ -20,7 +21,8 @@ Inherits from:
 *   `obj:remove( int line# )`
 *   `obj:select( int line# ) ==> bool`
 *   `obj:selected( int line# ) ==> bool`
-*   `obj:show( [ int line# ] )`
+*   `obj:show()` (show entire browser)
+*   `obj:show( int line# )` (show line)
 *   `obj:size( int W, int H )`
 *   `obj:swap( int line#A, int line#B )`
 *   `obj:text( int line# ) ==> *str label`
