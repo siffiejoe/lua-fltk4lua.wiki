@@ -41,7 +41,7 @@ Inherits from:
 *   `obj.bottomline = int set line#`
 *   `obj.middleline ==> int get line#`
 *   `obj.middleline = int set line#`
-*   `obj.column_char ==> str get` (default \t tab)
+*   `obj.column_char ==> str get` (default '\t' tab)
 *   `obj.column_char = str set`
 *   `obj.format_char ==> str get` (default @)
 *   `obj.format_char = str set`
