@@ -6,8 +6,8 @@ Corresponds to:
 Inherits from:
 [`Widget`](Widget)
 
-*   `fl.Box( i, i, i, i, ns ) ==> u`
-*   `fl.Box( t ) ==> u` (table constructor syntax)
+*   `fl.Box( x int, y int, w int, h int, *title str ) ==> userdata`
+*   `fl.Box{ table } ==> userdata` (table constructor syntax)
 *   methods defined for the [`Widget`](Widget) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
 
