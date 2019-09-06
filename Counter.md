@@ -18,9 +18,9 @@ Inherits from:
 **Properties**
 *   properties defined for [`Valuator`](Valuator) userdata type
 *   properties defined for [`Widget`](Widget) userdata type
-*   `obj.step ==> double increment` get (normal step)
-*   `obj.step = double increment` set (normal step)
-*   `obj.lstep = double increment` set (large step)
+*   `obj.step ==> int|double increment` get (normal step)
+*   `obj.step = int|double increment` set (normal step)
+*   `obj.lstep = int|double increment` set (large step)
 *   `obj.textfont ==> str fontname` get
 *   `obj.textfont = int|str font` set (index in font table, or name)
 *   `obj.textsize ==> int size` get
