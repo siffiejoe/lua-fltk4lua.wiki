@@ -7,7 +7,7 @@ Inherits from:
 [`Widget`](Widget)
 
 *   `fl.Chart( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-*   `fl.Chart{ table } ==> userdata Widget` (table constructor syntax)
+*   `fl.Chart{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
 *   methods defined for the [`Widget`](Widget) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
