@@ -12,12 +12,12 @@ Inherits from:
 *   `fl.Adjuster{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
 **Functions**
-*   methods defined for the [`Valuator`](Valuator) userdata type
-*   methods defined for the [`Widget`](Widget) userdata type
+*   methods defined for [`Valuator`](Valuator) userdata type
+*   methods defined for [`Widget`](Widget) userdata type
 ---
 **Properties**
-*   properties defined for the [`Valuator`](Valuator) userdata type
-*   properties defined for the [`Widget`](Widget) userdata type
+*   properties defined for [`Valuator`](Valuator) userdata type
+*   properties defined for [`Widget`](Widget) userdata type
 *   `obj.soft ==> bool` get
 *   `obj.soft = bool` set (draggable outside range)
 
