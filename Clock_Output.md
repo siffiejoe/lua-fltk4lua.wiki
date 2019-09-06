@@ -13,12 +13,12 @@ Inherits from:
     `Fl_Clock_Output::value(int H, int m, int s)`)
 *   methods defined for the [`Widget`](Widget) userdata type
 *   `obj.hour ==> int Hour` get
+*   `obj.minute ==> int Min` get
+*   `obj.second ==> int Sec` get
 *   `obj.type ==> str mode` get (see below)
 *   `obj.type = str mode` set (see below)
 *   `obj.value ==> int|double time` get (seconds since epoch. type depends on `lua_Integer`)
 *   `obj.value = int|double time` set (seconds since epoch. type depends on `lua_Integer`)
-*   `obj.minute  ==> int Min` get
-*   `obj.second  ==> int Sec` get
 *   properties defined for the [`Widget`](Widget) userdata type
 
 The `type` property / mode of the clock (output) can be set to one of the following values:
