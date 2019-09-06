@@ -12,6 +12,6 @@ Inherits from:
 ---
 **Functions**
 *   methods defined for [`Widget`](Widget) userdata type
---
+---
 **Properties**
 *   properties defined for [`Widget`](Widget) userdata type
