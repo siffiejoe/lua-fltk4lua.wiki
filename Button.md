@@ -18,7 +18,7 @@ Inherits from:
 *   `obj.value = bool v` set (1 on, 0 off)
 *   `obj.down_box ==> str Fl_Boxtype` get [Fl_Boxtype](https://www.fltk.org/doc-1.3/Enumerations_8H.html#ae48bf9070f8541de17829f54ccacc6bc)
 *   `obj.down_box = str Fl_Boxtype` set [Fl_Boxtype](https://www.fltk.org/doc-1.3/Enumerations_8H.html#ae48bf9070f8541de17829f54ccacc6bc)
-*   `obj.shortcut ==> userdata` (shortcut key)
+*   `obj.shortcut ==> userdata` (shortcut [key](https://www.fltk.org/doc-1.3/group__fl__events.html#ga12be48f03872da009734f557d1e761bc))
 *   `obj.shortcut = int|str|userdata` (shortcut [key](https://www.fltk.org/doc-1.3/group__fl__events.html#ga12be48f03872da009734f557d1e761bc))
 *   `obj.down_color ==> userdata` get [Fl_Color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a)
 *   `obj.down_color = int|userdata` set [Fl_Color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a)
