@@ -7,8 +7,9 @@ Inherits from:
 [`Clock_Output`](Clock_Output),
 [`Widget`](Widget)
 
-*   `fl.Clock( i, i, i, i, ns ) ==> u`
-*   `fl.Clock( t ) ==> u` (table constructor syntax)
+*   `fl.Clock( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Clock{ table } ==> userdata Widget` (table constructor syntax)
+---
 *   methods defined for the [`Clock_Output`](Clock_Output) userdata
     type
 *   methods defined for the [`Widget`](Widget) userdata type
