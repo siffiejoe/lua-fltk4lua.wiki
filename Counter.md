@@ -7,22 +7,28 @@ Inherits from:
 [`Valuator`](Valuator),
 [`Widget`](Widget)
 
-*   `fl.Counter( i, i, i, i, ns ) ==> u`
-*   `fl.Counter( t ) ==> u` (table constructor syntax)
+*   `fl.Counter( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Counter{ table entries } ==> userdata Widget` (table constructor syntax)
+---
 *   methods defined for the [`Valuator`](Valuator) userdata type
 *   methods defined for the [`Widget`](Widget) userdata type
-*   `obj.step  [get: d; set: d]`
-*   `obj.type  [get: s; set: s]`
-*   `obj.lstep  [get: -; set: d]`
-*   `obj.textfont  [get: s; set: is]`
-*   `obj.textsize  [get: i; set: i]`
-*   `obj.textcolor  [get: u; set: iu]`
 *   properties defined for the [`Valuator`](Valuator) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
+*   `obj.step ==> double increment` get (normal step)
+*   `obj.step = double increment` set (normal step)
+*   `obj.lstep = double increment` set (large step)
+*   `obj.textfont ==> str fontname` get
+*   `obj.textfont = int|str font` set (index in font table, or name)
+*   `obj.textsize ==> int size` get
+*   `obj.textsize = int size` set
+*   `obj.textcolor ==> userdata color` get ( [Fl_Color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a) )
+*   `obj.textcolor = int|userdata color` set ( [Fl_Color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a) )
+*   `obj.type ==> str mode` get (see below)
+*   `obj.type = str mode` set (see below)
 
-The `type` property of counters can be set to one of the following
+The `type` property / mode of counters can be set to one of the following
 values:
 
-*   `"FL_NORMAL_COUNTER"` (the default)
+*   `"FL_NORMAL_COUNTER"` (default)
 *   `"FL_SIMPLE_COUNTER"`
 
