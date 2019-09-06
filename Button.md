@@ -9,10 +9,11 @@ Inherits from:
 *   `fl.Button( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
 *   `fl.Button{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
+*   methods defined for the [`Widget`](Widget) userdata type
+*   properties defined for the [`Widget`](Widget) userdata type
 *   `obj:clear() ==> bool` (same as .value = 0)
 *   `obj:set() ==> bool` (same as value = 1)
 *   `obj:setonly()` (button on + others in group off)
-*   methods defined for the [`Widget`](Widget) userdata type
 *   `obj.value ==> bool status` get (1 on, 0 off)
 *   `obj.value = bool status` set (1 on, 0 off)
 *   `obj.down_box ==> str Fl_Boxtype` get [Fl_Boxtype](https://www.fltk.org/doc-1.3/Enumerations_8H.html#ae48bf9070f8541de17829f54ccacc6bc)
@@ -21,7 +22,6 @@ Inherits from:
 *   `obj.shortcut = int|str|userdata` (shortcut [key](https://www.fltk.org/doc-1.3/group__fl__events.html#ga12be48f03872da009734f557d1e761bc))
 *   `obj.down_color ==> userdata` get [Fl_Color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a)
 *   `obj.down_color = int|userdata` set [Fl_Color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a)
-*   properties defined for the [`Widget`](Widget) userdata type
 *   `obj.type ==> str mode` get (see below)
 *   `obj.type = str mode` set (see below)
 
