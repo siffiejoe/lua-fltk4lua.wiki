@@ -31,24 +31,24 @@ Inherits from:
     `Fl_Browser::visible(int line#)`)
 *   methods defined for the [`Browser_`](Browser_) userdata type
 *   methods defined for the [`Widget`](Widget) userdata type
-*   `obj.type ==> str get`
-*   `obj.type = str set`
-*   `obj.value ==> int get`
-*   `obj.value = int set`
+*   `obj.type ==> str` get
+*   `obj.type = str` set
+*   `obj.value ==> int` get
+*   `obj.value = int` set
 *   `obj.nitems ==> int lines` (corresponds to
     `Fl_Browser::size()`)
-*   `obj.topline ==> int get line#`
-*   `obj.topline = int set line#`
-*   `obj.bottomline ==> int get line#`
-*   `obj.bottomline = int set line#`
-*   `obj.middleline ==> int get line#`
-*   `obj.middleline = int set line#`
-*   `obj.column_char ==> str get` (default '\t' tab)
-*   `obj.column_char = str set`
-*   `obj.format_char ==> str get` (default @)
-*   `obj.format_char = str set`
-*   `obj.column_widths ==> table get`
-*   `obj.column_widths = table set`
+*   `obj.topline ==> int line#` get
+*   `obj.topline = int line#` set
+*   `obj.bottomline ==> int line#` get
+*   `obj.bottomline = int line#` set
+*   `obj.middleline ==> int line#` get
+*   `obj.middleline = int line#` set
+*   `obj.column_char ==> str` get (default '\t' tab)
+*   `obj.column_char = str` set
+*   `obj.format_char ==> str` get (default @)
+*   `obj.format_char = str` set
+*   `obj.column_widths ==> table` get
+*   `obj.column_widths = table` set
 *   properties defined for the [`Browser_`](Browser_) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
 
