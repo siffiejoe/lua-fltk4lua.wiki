@@ -6,21 +6,22 @@ Corresponds to:
 Inherits from:
 [`Widget`](Widget)
 
-*   `fl.Clock_Output( i, i, i, i, ns ) ==> u`
-*   `fl.Clock_Output( t ) ==> u` (table constructor syntax)
-*   `obj:setvalue( i, i, i )` (corresponds to
-    `Fl_Clock_Output::value(int, int, int)`)
+*   `fl.Clock_Output( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Clock_Output{ table } ==> userdata Widget` (table constructor syntax)
+---
+*   `obj:setvalue( int H, int m, int s )` (corresponds to
+    `Fl_Clock_Output::value(int H, int m, int s)`)
 *   methods defined for the [`Widget`](Widget) userdata type
-*   `obj.hour  [get: i; set: -]`
-*   `obj.type  [get: s; set: s]`
-*   `obj.value  [get: id; set: id]` (type depends on size of
-    `lua_Integer`)
-*   `obj.minute  [get: i; set: -]`
-*   `obj.second  [get: i; set: -]`
+*   `obj.hour ==> int Hour` get
+*   `obj.type ==> str mode` get (see below)
+*   `obj.type = str mode` set (see below)
+*   `obj.value ==> int|double time` get (seconds since epoch. type depends on `lua_Integer`)
+*   `obj.value = int|double time` set (seconds since epoch. type depends on `lua_Integer`)
+*   `obj.minute  ==> int Min` get
+*   `obj.second  ==> int Sec` get
 *   properties defined for the [`Widget`](Widget) userdata type
 
-The `type` property of the clock (output) can be set to one of the
-following values:
+The `type` property / mode of the clock (output) can be set to one of the following values:
 
 *   `"FL_SQUARE_CLOCK"` (the default)
 *   `"FL_ROUND_CLOCK"`
