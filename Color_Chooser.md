@@ -6,12 +6,17 @@ Corresponds to:
 Inherits from:
 [`Widget`](Widget)
 
+**Constructors**
 *   `fl.Color_Chooser( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
 *   `fl.Color_Chooser{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
+**Functions**
+*   methods defined for [`Widget`](Widget) userdata type
 *   `obj:rgb( double Red, double Green, double Blue ) ==> bool new` (1 if new, 0 was previous)
 *   `obj:hsv( double Hue, double Saturation, double Value ) ==> bool new` (1 if new, 0 was previous)
-*   methods defined for the [`Widget`](Widget) userdata type
+---
+**Properties**
+*   properties defined for [`Widget`](Widget) userdata type
 *   `obj.r ==> double Red` get
 *   `obj.g ==> double Green` get
 *   `obj.b ==> double Blue` get
@@ -20,9 +25,8 @@ Inherits from:
 *   `obj.value ==> double Value` get
 *   `obj.mode ==> int mode` get (see below)
 *   `obj.mode = int mode` set (see below)
-*   properties defined for the [`Widget`](Widget) userdata type
 
-(note: `Color_Chooser` does not inherit the methods and properties of
+(note: `Color_Chooser` does not inherit methods and properties of
 `Group`, although `Fl_Color_Chooser` is implemented as a sub-class of
 `Fl_Group`!)
 
