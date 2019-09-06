@@ -31,10 +31,10 @@ Inherits from:
     `Fl_Browser::visible(int line#)`)
 *   methods defined for the [`Browser_`](Browser_) userdata type
 *   methods defined for the [`Widget`](Widget) userdata type
-*   `obj.type ==> str` get (see below)
-*   `obj.type = str` set (see below)
-*   `obj.value ==> int` get
-*   `obj.value = int` set
+*   `obj.type ==> str mode` get (see below)
+*   `obj.type = str mode` set (see below)
+*   `obj.value ==> int line#` get
+*   `obj.value = int line#` set
 *   `obj.nitems ==> int lines` (corresponds to
     `Fl_Browser::size()`)
 *   `obj.topline ==> int line#` get
@@ -57,7 +57,7 @@ Inherits from:
 `Fl_Group`!)
 
 Different behavior for the browser can be selected by setting its
-`type` property to one of:
+`type` mode to one of:
 
 *   `"FL_NORMAL_BROWSER"` (the default)
 *   `"FL_SELECT_BROWSER"`
