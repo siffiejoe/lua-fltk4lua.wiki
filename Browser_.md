@@ -17,12 +17,12 @@ Corresponds to:
 *   `obj.hposition = int pos` set
 *   `obj.vposition ==> int pos` get
 *   `obj.vposition = pos` set (corresponds to `Fl_Browser_::position()`)
-*   `obj.has_scrollbar ==> str mode` (see below)
-*   `obj.has_scrollbar = str mode` (see below)
 *   `obj.scrollbar_size ==> int pixels` get
 *   `obj.scrollbar_size = int pixels` set
 *   `obj.scrollbar_width ==> int pixels` get (deprecated, use `obj.scrollbar_size` instead)
 *   `obj.scrollbar_width = int pixels` set (deprecated, use `obj.scrollbar_size =` instead)
+*   `obj.has_scrollbar ==> str mode` (see below)
+*   `obj.has_scrollbar = str mode` (see below)
 
 The `has_scrollbar` property of browser widgets can be set to one of
 the following modes to select which scrollbars are shown:
