@@ -7,13 +7,16 @@ Inherits from:
 [`Menu`](Menu),
 [`Widget`](Widget)
 
+**Constructors**
 *   `fl.Choice( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-*   `fl.Choice{ table } ==> userdata Widget` (table constructor syntax)
+*   `fl.Choice{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
-*   methods defined for the [`Menu`](Menu) userdata type
-*   methods defined for the [`Widget`](Widget) userdata type
+**Functions**
+*   methods defined for [`Menu`](Menu) userdata type
+*   methods defined for [`Widget`](Widget) userdata type
+---
+**Properties**
+*   properties defined for [`Menu`](Menu) userdata type
+*   properties defined for [`Widget`](Widget) userdata type
 *   `obj.value ==> int index` get (last item selected)
 *   `obj.value = int index` set (currently selected item)
-*   properties defined for the [`Menu`](Menu) userdata type
-*   properties defined for the [`Widget`](Widget) userdata type
-
