@@ -7,7 +7,7 @@ Inherits from:
 [`Widget`](Widget)
 
 *   `fl.Button( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-*   `fl.Button{ table } ==> userdata Widget` (table constructor syntax)
+*   `fl.Button{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
 *   `obj:clear() ==> bool` (same as .value = 0)
 *   `obj:set() ==> bool` (same as value = 1)
