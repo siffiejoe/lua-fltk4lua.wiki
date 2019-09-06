@@ -6,8 +6,9 @@ Corresponds to:
 Inherits from:
 [`Widget`](Widget)
 
-*   `fl.Button( int X, int Y, int W, int H, *str label ) ==> userdata`
-*   `fl.Button{ table } ==> userdata` (table constructor syntax)
+*   `fl.Button( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Button{ table } ==> userdata Widget` (table constructor syntax)
+---
 *   `obj:clear() ==> bool` (same as .value = 0)
 *   `obj:set() ==> bool` (same as value = 1)
 *   `obj:setonly()` (button on + others in group off)
@@ -25,7 +26,7 @@ Inherits from:
 *   properties defined for the [`Widget`](Widget) userdata type
 
 Different behavior for the button can be selected by setting its
-`type` mode to one of:
+`type` property / mode to one of:
 
 *   `"FL_NORMAL_BUTTON"` (the default)
 *   `"FL_TOGGLE_BUTTON"`
