@@ -13,8 +13,8 @@ Inherits from:
 *   `obj:add( str text, *bool checked )` ( Add line to browser, set checkbox status )
 *   `obj:check_all()`
 *   `obj:check_none()`
-*   `obj:checked( int line# ) ==> bool` get
-*   `obj:checked( int line#, bool )` set
+*   `obj:checked( int line# ) ==> bool checked` get checkbox status
+*   `obj:checked( int line#, bool checked )` set checkbox status
 *   `obj:clear()`
 *   `obj:remove( int line# ) ==> int #lines left`
 *   `obj:set_checked( int line# )` ( same as `obj:checked( line#, 1 )` )
