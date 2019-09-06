@@ -8,6 +8,7 @@ Inherits from:
 
 *   `fl.Chart( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
 *   `fl.Chart{ table } ==> userdata Widget` (table constructor syntax)
+---
 *   `obj:add( double val, *str label, *int|userdata color )` (add value to chart)
 *   `obj:bounds() ==> double lower, double upper`
 *   `obj:bounds( double lower, double upper )`
