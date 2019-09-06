@@ -58,9 +58,9 @@ Inherits from:
 `Fl_Group`!)
 
 Different behavior for the browser can be selected by setting its
-`type` mode to one of:
+`type` property / mode to one of:
 
-*   `"FL_NORMAL_BROWSER"` (the default)
+*   `"FL_NORMAL_BROWSER"` (default)
 *   `"FL_SELECT_BROWSER"`
 *   `"FL_HOLD_BROWSER"`
 *   `"FL_MULTI_BROWSER"`
