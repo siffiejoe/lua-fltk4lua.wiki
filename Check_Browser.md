@@ -7,13 +7,13 @@ Inherits from:
 [`Browser_`](Browser_),
 [`Widget`](Widget)
 
+**Constructors**
 *   `fl.Check_Browser( int X, int Y, int W, int H, *str label ) ==> userdata Widget`  
 *   `fl.Check_Browser{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
-*   methods defined for the [`Browser_`](Browser_) userdata type
-*   methods defined for the [`Widget`](Widget) userdata type
-*   properties defined for the [`Browser_`](Browser_) userdata type
-*   properties defined for the [`Widget`](Widget) userdata type
+**Functions**
+*   methods defined for [`Browser_`](Browser_) userdata type
+*   methods defined for [`Widget`](Widget) userdata type
 *   `obj:add( str text, *bool checked )` ( Add line to browser, set checkbox status )
 *   `obj:check_all()`
 *   `obj:check_none()`
@@ -23,6 +23,11 @@ Inherits from:
 *   `obj:remove( int line# ) ==> int #lines left`
 *   `obj:set_checked( int line# )` ( same as `obj:checked( line#, 1 )` )
 *   `obj:text( int line# ) ==> *str line text`
+---
+**Properties**
+
+*   properties defined for [`Browser_`](Browser_) userdata type
+*   properties defined for [`Widget`](Widget) userdata type
 *   `obj.value ==> int current line#`
 *   `obj.nitems ==> int #lines`
 *   `obj.nchecked ==> #lines checked`
