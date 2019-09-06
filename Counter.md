@@ -7,13 +7,17 @@ Inherits from:
 [`Valuator`](Valuator),
 [`Widget`](Widget)
 
+**Constructors**
 *   `fl.Counter( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
 *   `fl.Counter{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
-*   methods defined for the [`Valuator`](Valuator) userdata type
-*   methods defined for the [`Widget`](Widget) userdata type
-*   properties defined for the [`Valuator`](Valuator) userdata type
-*   properties defined for the [`Widget`](Widget) userdata type
+**Functions**
+*   methods defined for [`Valuator`](Valuator) userdata type
+*   methods defined for [`Widget`](Widget) userdata type
+---
+**Properties**
+*   properties defined for [`Valuator`](Valuator) userdata type
+*   properties defined for [`Widget`](Widget) userdata type
 *   `obj.step ==> double increment` get (normal step)
 *   `obj.step = double increment` set (normal step)
 *   `obj.lstep = double increment` set (large step)
@@ -31,4 +35,3 @@ values:
 
 *   `"FL_NORMAL_COUNTER"` (default)
 *   `"FL_SIMPLE_COUNTER"`
-
