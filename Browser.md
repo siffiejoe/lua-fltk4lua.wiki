@@ -7,7 +7,7 @@ Inherits from:
 [`Browser_`](Browser_),
 [`Widget`](Widget)
 
-*   `fl.Browser( int X, int Y, int W, int H, *str title ) ==> userdata`
+*   `fl.Browser( int X, int Y, int W, int H, *str label ) ==> userdata`
 *   `fl.Browser{ table } ==> userdata` (table constructor syntax)
 *   `obj:add( *str newtext )`
 *   `obj:clear()`
