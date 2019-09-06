@@ -7,8 +7,9 @@ Inherits from:
 [`Valuator`](Valuator),
 [`Widget`](Widget)
 
-*   `fl.Adjuster( int X, int Y, int W, int H, *str label ) ==> userdata`
-*   `fl.Adjuster{ table } ==> userdata` (table constructor syntax)
+*   `fl.Adjuster( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Adjuster{ table } ==> userdata Widget` (table constructor syntax)
+---
 *   methods defined for the [`Valuator`](Valuator) userdata type
 *   methods defined for the [`Widget`](Widget) userdata type
 *   `obj.soft ==> bool` get
