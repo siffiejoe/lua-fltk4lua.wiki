@@ -6,11 +6,12 @@ Corresponds to:
 Inherits from:
 [`Widget`](Widget)
 
+**Constructors**
 *   `fl.Chart( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
 *   `fl.Chart{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
-*   methods defined for the [`Widget`](Widget) userdata type
-*   properties defined for the [`Widget`](Widget) userdata type
+**Functions**
+*   methods defined for [`Widget`](Widget) userdata type
 *   `obj:add( double val, *str label, *int|userdata color )` (add value to chart)
 *   `obj:bounds() ==> double lower, double upper`
 *   `obj:bounds( double lower, double upper )`
@@ -18,6 +19,9 @@ Inherits from:
 *   `obj:insert( int index, double val, *str label, *int|userdata color )` (insert at index position)
 *   `obj:replace( int index, double val, *str label, *int|userdata color )` (replace at index position)
 *   `obj:size(int W, int H)`
+---
+**Properties**
+*   properties defined for [`Widget`](Widget) userdata type
 *   `obj.maxsize ==> int max` get (maximum number of data values)
 *   `obj.maxsize = int max` set (maximum number of data values)
 *   `obj.autosize ==> bool` get
