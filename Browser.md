@@ -31,8 +31,8 @@ Inherits from:
     `Fl_Browser::visible(int line#)`)
 *   methods defined for the [`Browser_`](Browser_) userdata type
 *   methods defined for the [`Widget`](Widget) userdata type
-*   `obj.type ==> str` get
-*   `obj.type = str` set
+*   `obj.type ==> str` get (see below)
+*   `obj.type = str` set (see below)
 *   `obj.value ==> int` get
 *   `obj.value = int` set
 *   `obj.nitems ==> int lines` (corresponds to
