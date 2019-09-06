@@ -7,11 +7,15 @@ Inherits from:
 [`Valuator`](Valuator),
 [`Widget`](Widget)
 
+**Constructors**
 *   `fl.Adjuster( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
 *   `fl.Adjuster{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
+**Functions**
 *   methods defined for the [`Valuator`](Valuator) userdata type
 *   methods defined for the [`Widget`](Widget) userdata type
+---
+**Properties**
 *   properties defined for the [`Valuator`](Valuator) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
 *   `obj.soft ==> bool` get
