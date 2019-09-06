@@ -6,7 +6,7 @@ Corresponds to:
 Inherits from:
 [`Widget`](Widget)
 
-*   `fl.Box( int X, int Y, int W, int H, *str title ) ==> userdata`
+*   `fl.Box( int X, int Y, int W, int H, *str label ) ==> userdata`
 *   `fl.Box{ table } ==> userdata` (table constructor syntax)
 *   methods defined for the [`Widget`](Widget) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
