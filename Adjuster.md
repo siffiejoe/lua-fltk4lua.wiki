@@ -12,8 +12,8 @@ Inherits from:
 ---
 *   methods defined for the [`Valuator`](Valuator) userdata type
 *   methods defined for the [`Widget`](Widget) userdata type
-*   `obj.soft ==> bool` get
-*   `obj.soft = bool` set (draggable outside range)
 *   properties defined for the [`Valuator`](Valuator) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
+*   `obj.soft ==> bool` get
+*   `obj.soft = bool` set (draggable outside range)
 
