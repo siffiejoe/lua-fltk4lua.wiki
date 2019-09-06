@@ -10,7 +10,7 @@ Inherits from:
 *   `fl.Check_Browser( int X, int Y, int W, int H, *str label ) ==> userdata Widget`  
 *   `fl.Check_Browser{ table } ==> userdata Widget` (table constructor syntax)
 ---
-*   `obj:add( *str text, bool check )` (Add newline to end of browser w/ optional check)
+*   `obj:add( str text, *bool checked )` ( Add line to browser, set checkbox status )
 *   `obj:check_all()`
 *   `obj:check_none()`
 *   `obj:checked( int line# ) ==> bool` get
