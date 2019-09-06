@@ -3,10 +3,13 @@
 Corresponds to:
 [`Fl_Browser_`](http://www.fltk.org/doc-1.3/classFl__Browser__.html)
 
+**Functions**
 *   `obj:deselect( *int docallbacks=0 ) ==> bool` (1 if state changed, else 0)
 *   `obj:scrollbar_left()` (moves vert scrollbar left of list)
 *   `obj:scrollbar_right()` (moves vert scrollbar right of list)
 *   `obj:sort( *str flag )` ( 'FL_SORT_ASCENDING' or 'FL_SORT_DESCENDING' )
+---
+**Properties**
 *   `obj.textfont ==> str textfont` get
 *   `obj.textfont = int|str textfont` set
 *   `obj.textsize ==> int textsize` get
