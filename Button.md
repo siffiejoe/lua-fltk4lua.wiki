@@ -11,8 +11,8 @@ Inherits from:
 ---
 *   methods defined for the [`Widget`](Widget) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
-*   `obj:clear() ==> bool` (same as .value = 0)
-*   `obj:set() ==> bool` (same as value = 1)
+*   `obj:clear() ==> bool` (same as obj.value = 0)
+*   `obj:set() ==> bool` (same as obj.value = 1)
 *   `obj:setonly()` (button on + others in group off)
 *   `obj.value ==> bool status` get (1 on, 0 off)
 *   `obj.value = bool status` set (1 on, 0 off)
