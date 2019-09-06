@@ -19,8 +19,10 @@ Corresponds to:
 *   `obj.vposition = pos` set (corresponds to `Fl_Browser_::position()`)
 *   `obj.scrollbar_size ==> int pixels` get
 *   `obj.scrollbar_size = int pixels` set
-*   `obj.scrollbar_width ==> int pixels` get (deprecated, use `obj.scrollbar_size` instead)
-*   `obj.scrollbar_width = int pixels` set (deprecated, use `obj.scrollbar_size =` instead)
+*   `obj.scrollbar_width ==> int pixels` get  
+     (deprecated, use `obj.scrollbar_size` instead)
+*   `obj.scrollbar_width = int pixels` set  
+     (deprecated, use `obj.scrollbar_size =` instead)
 *   `obj.has_scrollbar ==> str mode` (see below)
 *   `obj.has_scrollbar = str mode` (see below)
 
