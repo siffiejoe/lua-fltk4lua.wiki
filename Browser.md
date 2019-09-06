@@ -7,11 +7,12 @@ Inherits from:
 [`Browser_`](Browser_),
 [`Widget`](Widget)
 
-*   `fl.Browser( int X, int Y, int W, int H, *str label ) ==> userdata`
-*   `fl.Browser{ table } ==> userdata` (table constructor syntax)
+*   `fl.Browser( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Browser{ table } ==> userdata Widget` (table constructor syntax)
+---
 *   `obj:add( *str newtext )`
 *   `obj:clear()`
-*   `obj:displayed( int line# ) ==> bool`
+*   `obj:displayed( int line# ) ==> bool showing` (1 visible, 0 if not)
 *   `obj:hide()` (hide entire browser)
 *   `obj:hide( int line# )` (hide line)
 *   `obj:insert( int line#, *str newtext )`
@@ -19,8 +20,8 @@ Inherits from:
 *   `obj:make_visible( int line# )`
 *   `obj:move( int to, int from )`
 *   `obj:remove( int line# )`
-*   `obj:select( int line# ) ==> bool`
-*   `obj:selected( int line# ) ==> bool`
+*   `obj:select( int line# ) ==> bool state change` (1 if state changed, 0 if not)
+*   `obj:selected( int line# ) ==> bool status` (1 if item selected, 0 if not)
 *   `obj:show()` (show entire browser)
 *   `obj:show( int line# )` (show line)
 *   `obj:size( int W, int H )`
