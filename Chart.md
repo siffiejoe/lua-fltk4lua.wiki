@@ -6,27 +6,30 @@ Corresponds to:
 Inherits from:
 [`Widget`](Widget)
 
-*   `fl.Chart( i, i, i, i, ns ) ==> u`
-*   `fl.Chart( t ) ==> u` (table constructor syntax)
-*   `obj:add( d, ns, niu )`
-*   `obj:bounds() ==> d, d`
-*   `obj:bounds( d, d )`
-*   `obj:clear()`
-*   `obj:insert( i, d, ns, niu )`
-*   `obj:replace( i, d, ns, niu )`
-*   `obj:size( i, i )`
+*   `fl.Chart( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Chart{ table } ==> userdata Widget` (table constructor syntax)
+*   `obj:add( double val, *str label, *int|userdata color )` (add value to chart)
+*   `obj:bounds() ==> double lower, double upper`
+*   `obj:bounds( double lower, double upper )`
+*   `obj:clear()` (remove all values from chart)
+*   `obj:insert( int index, double val, *str label, *int|userdata color )` (insert at index position)
+*   `obj:replace( int index, double val, *str label, *int|userdata color )` (replace at index position)
+*   `obj:size(int W, int H)`
 *   methods defined for the [`Widget`](Widget) userdata type
-*   `obj.type  [get: s; set: s]`
-*   `obj.maxsize  [get: i; set: i]`
-*   `obj.autosize  [get: b; set: b]`
-*   `obj.textsize  [get: i; set: i]`
-*   `obj.textcolor  [get: u; set: iu]`
-*   `obj.chart_size  [get: i; set: -]` (corresponds to
-    `Fl_Chart::size()`)
+*   `obj.type ==> str mode` (see below)
+*   `obj.type = str mode` (see below)
+*   `obj.maxsize ==> int max` get (maximum number of data values)
+*   `obj.maxsize = int max` set (maximum number of data values)
+*   `obj.autosize ==> bool` get
+*   `obj.autosize = bool` set
+*   `obj.textsize ==> int pixels` get Fl_Fontsize
+*   `obj.textsize = int pixels` set Fl_Fontsize
+*   `obj.textcolor ==> userdata color` get [Fl_Color](https://www.fltk.org/doc-1.3/group__fl__attributes.html)
+*   `obj.textcolor = int|userdata color` set [Fl_Color](https://www.fltk.org/doc-1.3/group__fl__attributes.html)
+*   `obj.chart_size ==> int` get (corresponds to `Fl_Chart::size()`)
 *   properties defined for the [`Widget`](Widget) userdata type
 
-The `type` property of charts can be set to one of the following
-values:
+The `type` property / mode of charts can be set to one of the following values:
 
 *   `"FL_BAR_CHART"`
 *   `"FL_FILLED_CHART"`
