@@ -6,21 +6,26 @@ Corresponds to:
 Inherits from:
 [`Widget`](Widget)
 
-*   `fl.Button( i, i, i, i, ns ) ==> u`
-*   `fl.Button( t ) ==> u` (table constructor syntax)
-*   `obj:clear() ==> b`
-*   `obj:set() ==> b`
-*   `obj:setonly()`
+*   `fl.Button( int X, int Y, int W, int H, *str label ) ==> userdata`
+*   `fl.Button{ table } ==> userdata` (table constructor syntax)
+*   `obj:clear() ==> bool` (same as .value = 0)
+*   `obj:set() ==> bool` (same as value = 1)
+*   `obj:setonly()` (button on + others in group off)
 *   methods defined for the [`Widget`](Widget) userdata type
-*   `obj.type  [get: s; set: s]`
-*   `obj.value  [get: b; set: b]`
-*   `obj.down_box  [get: s; set: s]`
-*   `obj.shortcut  [get: u; set: isu]`
-*   `obj.down_color  [get: u; set: iu]`
+*   `obj.type ==> str mode` get (see below)
+*   `obj.type = str mode` set (see below)
+*   `obj.value ==> bool v` get (1 on, 0 off)
+*   `obj.value = bool v` set (1 on, 0 off)
+*   `obj.down_box ==> str [Fl_Boxtype](https://www.fltk.org/doc-1.3/Enumerations_8H.html#ae48bf9070f8541de17829f54ccacc6bc)` get
+*   `obj.down_box = str [Fl_Boxtype](https://www.fltk.org/doc-1.3/Enumerations_8H.html#ae48bf9070f8541de17829f54ccacc6bc)` set
+*   `obj.shortcut ==> userdata` (shortcut key)
+*   `obj.shortcut = int|str|userdata` (shortcut [key](https://www.fltk.org/doc-1.3/group__fl__events.html#ga12be48f03872da009734f557d1e761bc))
+*   `obj.down_color ==> userdata` get [Fl_Color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a)
+*   `obj.down_color = int|userdata` set [Fl_Color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a)
 *   properties defined for the [`Widget`](Widget) userdata type
 
 Different behavior for the button can be selected by setting its
-`type` property to one of:
+`type` mode to one of:
 
 *   `"FL_NORMAL_BUTTON"` (the default)
 *   `"FL_TOGGLE_BUTTON"`
