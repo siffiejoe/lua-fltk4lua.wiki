@@ -29,5 +29,5 @@ Inherits from:
 
 The `type` property / mode of clock (output) can be set to one of the following values:
 
-*   `"FL_SQUARE_CLOCK"` (the default)
+*   `"FL_SQUARE_CLOCK"` (default)
 *   `"FL_ROUND_CLOCK"`
