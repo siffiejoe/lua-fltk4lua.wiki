@@ -6,14 +6,18 @@ Corresponds to:
 Inherits from:
 [`Widget`](Widget)
 
+**Constructors**
 *   `fl.Button( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
 *   `fl.Button{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
-*   methods defined for the [`Widget`](Widget) userdata type
-*   properties defined for the [`Widget`](Widget) userdata type
+**Functions**
+*   methods defined for [`Widget`](Widget) userdata type
 *   `obj:clear()` (same as obj.value = 0)
 *   `obj:set()` (same as obj.value = 1)
 *   `obj:setonly()` (button on + others in group off)
+---
+**Properties**
+*   properties defined for [`Widget`](Widget) userdata type
 *   `obj.value ==> bool status` get ( 1 on, 0 off )
 *   `obj.value = int status` set ( > 0 on, 0 off )
 *   `obj.down_box ==> str Fl_Boxtype` get [Fl_Boxtype](https://www.fltk.org/doc-1.3/Enumerations_8H.html#ae48bf9070f8541de17829f54ccacc6bc)
