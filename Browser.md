@@ -10,6 +10,10 @@ Inherits from:
 *   `fl.Browser( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
 *   `fl.Browser{ table } ==> userdata Widget` (table constructor syntax)
 ---
+*   methods defined for the [`Browser_`](Browser_) userdata type
+*   methods defined for the [`Widget`](Widget) userdata type
+*   properties defined for the [`Browser_`](Browser_) userdata type
+*   properties defined for the [`Widget`](Widget) userdata type
 *   `obj:add( *str newtext )`
 *   `obj:clear()`
 *   `obj:displayed( int line# ) ==> bool showing` (1 visible, 0 if not)
@@ -30,10 +34,6 @@ Inherits from:
 *   `obj:text( int line#, str newtext )`
 *   `obj:line_visible( int line# ) ==> bool` (corresponds to
     `Fl_Browser::visible(int line#)`)
-*   methods defined for the [`Browser_`](Browser_) userdata type
-*   methods defined for the [`Widget`](Widget) userdata type
-*   `obj.type ==> str mode` get (see below)
-*   `obj.type = str mode` set (see below)
 *   `obj.value ==> int line#` get
 *   `obj.value = int line#` set
 *   `obj.nitems ==> int lines` (corresponds to
@@ -50,8 +50,8 @@ Inherits from:
 *   `obj.format_char = str` set
 *   `obj.column_widths ==> table` get
 *   `obj.column_widths = table` set
-*   properties defined for the [`Browser_`](Browser_) userdata type
-*   properties defined for the [`Widget`](Widget) userdata type
+*   `obj.type ==> str mode` get (see below)
+*   `obj.type = str mode` set (see below)
 
 (note: `Browser` does not inherit the methods and properties of
 `Group`, although `Fl_Browser` is implemented as a sub-class of
