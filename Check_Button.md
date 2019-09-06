@@ -7,8 +7,9 @@ Inherits from:
 [`Button`](Button),
 [`Widget`](Widget)
 
-*   `fl.Check_Button( i, i, i, i, ns ) ==> u`
-*   `fl.Check_Button( t ) ==> u` (table constructor syntax)
+*   `fl.Check_Button( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Check_Button{ table } ==> userdata Widget` (table constructor syntax)
+---
 *   methods defined for the [`Button`](Button) userdata type
 *   methods defined for the [`Widget`](Widget) userdata type
 *   properties defined for the [`Button`](Button) userdata type
