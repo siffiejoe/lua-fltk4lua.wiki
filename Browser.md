@@ -8,7 +8,7 @@ Inherits from:
 [`Widget`](Widget)
 
 *   `fl.Browser( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-*   `fl.Browser{ table } ==> userdata Widget` (table constructor syntax)
+*   `fl.Browser{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
 *   methods defined for the [`Browser_`](Browser_) userdata type
 *   methods defined for the [`Widget`](Widget) userdata type
