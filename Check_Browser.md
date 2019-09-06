@@ -8,7 +8,7 @@ Inherits from:
 [`Widget`](Widget)
 
 *   `fl.Check_Browser( int X, int Y, int W, int H, *str label ) ==> userdata Widget`  
-*   `fl.Check_Browser{ table } ==> userdata Widget` (table constructor syntax)
+*   `fl.Check_Browser{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
 *   `obj:add( str text, *bool checked )` ( Add line to browser, set checkbox status )
 *   `obj:check_all()`
