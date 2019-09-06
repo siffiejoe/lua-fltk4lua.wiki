@@ -11,8 +11,8 @@ Corresponds to:
 *   `obj.textfont = int|str textfont` set
 *   `obj.textsize ==> int textsize` get
 *   `obj.textsize = int textsize` set
-*   `obj.textcolor ==> userdata` get
-*   `obj.textcolor = int|userdata` set
+*   `obj.textcolor ==> userdata color` get [Fl_Color](https://www.fltk.org/doc-1.3/group__fl__attributes.html)
+*   `obj.textcolor = int|userdata color` set [Fl_Color](https://www.fltk.org/doc-1.3/group__fl__attributes.html)
 *   `obj.hposition ==> int pos` get
 *   `obj.hposition = int pos` set
 *   `obj.vposition ==> int pos` get
