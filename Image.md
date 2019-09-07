@@ -4,7 +4,7 @@ Corresponds to:
 [`Fl_Image`](http://www.fltk.org/doc-1.3/classFl__Image.html)
 
 **Functions**
-*   `obj:color_average( int|userdata Fl_Color, double image )` ( [Fl_Color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a).  blend amount: 0.0 image, 1.0 full image shown )
+*   `obj:color_average( int|userdata Fl_Color, double image )` [Fl_Color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a) ( blend amount: 0.0 image, 1.0 full image shown )
 *   `obj:desaturate()` ( convert to [greyscale](https://www.fltk.org/doc-1.3/classFl__Image.html#a228a8a1104eb4ba616d0649d79a4956f) )
 *   `obj:inactive()` ( copy appears [greyed](https://www.fltk.org/doc-1.3/classFl__Image.html#aeaf2391ad1c94e246877188851861f5e) out )
 *   `obj:uncache()` ( [delete](https://www.fltk.org/doc-1.3/classFl__Image.html#afde690f970347951cd3ee3ca6a255a33) cache data )
