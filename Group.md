@@ -22,11 +22,11 @@ Inherits from:
 *   `obj:clear()` ( Deletes all child widgets from memory recursively )
 *   `obj:end_group()` ( corresponds to `Fl_Group::end()` )
 *   `obj:find( userdata widget ) ==> int index`
-*   `obj:insert( userdata widget, int index )`
+*   `obj:insert( userdata widget, int @index )`
 *   `obj:remove( int index )`
 ---
 **Properties**
-*   properties defined for the [`Widget`](Widget) userdata type
+*   properties defined for [`Widget`](Widget) userdata type
 *   `obj.children ==> int #widgets` ( # child widgets group has )
 *   `obj.resizable ==> *userdata widget` get ( [resizable](https://www.fltk.org/doc-1.3/classFl__Group.html#afd220e45e1ac817bde7d6a25fdf74e37) )
 *   `obj.resizable = *userdata widget` set ( [resizable](https://www.fltk.org/doc-1.3/classFl__Group.html#afd220e45e1ac817bde7d6a25fdf74e37) )
