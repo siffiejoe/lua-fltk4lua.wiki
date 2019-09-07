@@ -29,8 +29,8 @@ Inherits from:
 *   `obj.iconsize = int size` set (default 20 pixels)
 *   `obj.textsize ==> int size` get (in pixels)
 *   `obj.textsize = int size` set (in pixels)
-*   `obj.filetype ==> str mode` get ` (see below)
-*   `obj.filetype = str mode` set ` (see below)
+*   `obj.filetype ==> str mode` get (see below)
+*   `obj.filetype = str mode` set (see below)
 
 (note: `File_Browser` does not inherit the methods and properties of
 `Group`, although `Fl_File_Browser` is implemented as a sub-class of
