@@ -7,39 +7,56 @@ Corresponds to:
 Inherits from:
 [`Widget`](Widget)
 
-*   `fl.Input( i, i, i, i, ns ) ==> u`
-*   `fl.Input( t ) ==> u` (table constructor syntax)
-*   `obj:copy( i ) ==> b`
-*   `obj:copy_cuts() ==> b`
-*   `obj:cut( [i [, i]] ) ==> b`
-*   `obj:index( i ) ==> i`
-*   `obj:insert( s ) ==> b`
-*   `obj:replace( i, i, ns ) ==> b`
-*   `obj:size( i, i )`
-*   `obj:undo()`
-*   methods defined for the [`Widget`](Widget) userdata type
-*   `obj.mark  [get: i; set: i]`
-*   `obj.type  [get: s; set: s]`
-*   `obj.wrap  [get: b; set: b]`
-*   `obj.value  [get: s; set: s]`
-*   `obj.tab_nav  [get: b; set: b]`
-*   `obj.readonly  [get: b; set: b]`
-*   `obj.shortcut  [get: u; set: isu]`
-*   `obj.textfont  [get: s; set: is]`
-*   `obj.textsize  [get: i; set: i]`
-*   `obj.textcolor  [get: u; set: iu]`
-*   `obj.value_size  [get: i; set: -]` (corresponds to
-    `Fl_Input_::size()`)
-*   `obj.cursor_color  [get: u; set: iu]`
-*   `obj.maximum_size  [get: i; set: i]`
-*   `obj.cursor_position  [get: i; set: i]` (corresponds to
-    `Fl_Input_::position(int [, int])`)
-*   properties defined for the [`Widget`](Widget) userdata type
+**Constructors**
+*   `fl.Input( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Input{ table entries } ==> userdata Widget` (table constructor syntax)
+---
+**Functions**
+*   methods defined for [`Widget`](Widget) userdata type
+*   `obj:copy( int destination ) ==> bool success` ( 0 current selection, 1 cut/paste clipboard )
+*   `obj:copy_cuts() ==> bool success` ( 0 if no change )
+*   `obj:cut( ) ==> bool success` ( Delete current selection.  return 0 )
+*   `obj:cut( int bytes ) ==> bool success` ( delete bytes after cursor.  return 0 )
+*   `obj:cut( int begin, int end ) ==> bool success` ( del chars between begin & end.  return 0 )
+*   `obj:index( int i ) ==> int char` ( Return char at index i )
+*   `obj:insert( str text ) ==> bool success` ( insert text at cursor.  return 0 )
+*   `obj:replace( int begin, int end, *str text ) ==> bool success` ( delete from begin to end, then insert text. return 0 )
+*   `obj:size( int W, int H )` set ( width & height of widget )
+*   `obj:undo()` ( Undoes changes to text buffer )
+---
+**Properties**
+*   properties defined for [`Widget`](Widget) userdata type
+*   `obj.mark ==> int index` get ( index in text )
+*   `obj.mark = int index` set ( index in text )
+*   `obj.wrap ==> int status` get
+*   `obj.wrap = int status` set ( only for multi-line input )
+*   `obj.value ==> str text` get
+*   `obj.value = str text` set
+*   `obj.tab_nav ==> bool val` get ( 1 advance focus (default). 0 insert tab char )
+*   `obj.tab_nav = bool val` set ( 1 advance focus (default). 0 insert tab char )
+*   `obj.readonly ==> bool val` get ( non-zero if widget is read-only )
+*   `obj.readonly = bool val` get ( 0 = editable )
+*   `obj.shortcut ==> userdata key` get ( shortcut key for widget )
+*   `obj.shortcut = int|str|userdata key` set
+*   `obj.textfont ==> str index` get ( [Fl_Font](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a2ac46d9f082834b969fffe490a03a709) index )
+*   `obj.textfont = int|str font` set ( [Fl_Font](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a2ac46d9f082834b969fffe490a03a709) index or name )
+*   `obj.textsize ==> int size` get ( in pixels )
+*   `obj.textsize = int size` set ( in pixels )
+*   `obj.textcolor ==> userdata color` get ( [Fl_color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a) )
+*   `obj.textcolor = int|userdata color` set ( [Fl_color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a) )
+*   `obj.value_size ==> int bytes` get ( corresponds to `Fl_Input_::size()` )
+*   `obj.cursor_color ==> userdata color` get ( [Fl_color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a) )
+*   `obj.cursor_color = int|userdata color` set ( [Fl_color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a) )
+*   `obj.maximum_size ==> int max` get ( maximum length of input field in chars )
+*   `obj.maximum_size = int max` set ( maximum length of input field in chars )
+*   `obj.cursor_position ==> int index` get ( position of cursor, `Fl_Input_::position()` )
+*   `obj.cursor_position = int index` set ( position of cursor, `Fl_Input_::position( i )` )
+*   `obj.type ==> str mode` get ( see below )
+*   `obj.type = str mode` set ( see below )
 
-The `type` property of input widgets can be set to one of the
-following values:
+The `type` property / mode of input widgets can be set to one of the following values:
 
-*   `"FL_NORMAL_INPUT"` (the default)
+*   `"FL_NORMAL_INPUT"` (default)
 *   `"FL_FLOAT_INPUT"`
 *   `"FL_INT_INPUT"`
 *   `"FL_HIDDEN_INPUT"`
@@ -49,4 +66,3 @@ following values:
 *   `"FL_MULTILINE_OUTPUT"`
 *   `"FL_MULTILINE_INPUT_WRAP"`
 *   `"FL_MULTILINE_OUTPUT_WRAP"`
-
