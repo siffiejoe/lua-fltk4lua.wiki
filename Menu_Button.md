@@ -19,7 +19,7 @@ Inherits from:
 *   properties defined for the [`Menu`](Menu) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
 *   `obj.type ==> str mode` get ( see below )
-*   `obj.type ==> str mode` set ( see below )
+*   `obj.type = str mode` set ( see below )
 
 The `type` property / mode of menu button widgets can be set to one of the
 following values to select the mouse button(s) that activate the menu:
