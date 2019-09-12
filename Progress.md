@@ -6,11 +6,18 @@ Corresponds to:
 Inherits from:
 [`Widget`](Widget)
 
-*   `fl.Progress( i, i, i, i, ns ) ==> u`
-*   `fl.Progress( t ) ==> u` (table constructor syntax)
-*   methods defined for the [`Widget`](Widget) userdata type
-*   `obj.value  [get: d; set: d]`
-*   `obj.maximum  [get: d; set: d]`
-*   `obj.minimum  [get: d; set: d]`
-*   properties defined for the [`Widget`](Widget) userdata type
-
+**Constructors**
+*   `fl.Progress( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Progress{ table entries } ==> userdata Widget` (table constructor syntax)
+---
+**Functions**
+*   methods defined for [`Widget`](Widget) userdata type
+---
+**Properties**
+*   properties defined for [`Widget`](Widget) userdata type
+*   `obj.value ==> int val` get ( current value in progress widget )
+*   `obj.value = int val` set ( current value in progress widget )
+*   `obj.minimum ==> int min` get
+*   `obj.minimum = int min` set
+*   `obj.maximum ==> int max` get
+*   `obj.maximum = int max` set
