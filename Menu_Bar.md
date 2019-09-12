@@ -7,10 +7,15 @@ Inherits from:
 [`Menu`](Menu),
 [`Widget`](Widget)
 
-*   `fl.Menu_Bar( i, i, i, i, ns ) ==> u`
-*   `fl.Menu_Bar( t ) ==> u` (table constructor syntax)
+**Constructors**
+*   `fl.Menu_Bar( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Menu_Bar{ table entries } ==> userdata Widget` (table constructor syntax)
+---
+**Functions**
 *   methods defined for the [`Menu`](Menu) userdata type
 *   methods defined for the [`Widget`](Widget) userdata type
+---
+**Properties**
 *   properties defined for the [`Menu`](Menu) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
 
