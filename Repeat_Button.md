@@ -7,11 +7,15 @@ Inherits from:
 [`Button`](Button),
 [`Widget`](Widget)
 
-*   `fl.Repeat_Button( i, i, i, i, ns ) ==> u`
-*   `fl.Repeat_Button( t ) ==> u` (table constructor syntax)
+**Constructors**
+*   `fl.Repeat_Button( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Repeat_Button{ table entries } ==> userdata Widget` (table constructor syntax)
+---
+**Functions**
+*   methods defined for [`Button`](Button) userdata type
+*   methods defined for [`Widget`](Widget) userdata type
 *   `obj:deactivate()`
-*   methods defined for the [`Button`](Button) userdata type
-*   methods defined for the [`Widget`](Widget) userdata type
-*   properties defined for the [`Button`](Button) userdata type
-*   properties defined for the [`Widget`](Widget) userdata type
-
+---
+**Properties**
+*   properties defined for [`Button`](Button) userdata type
+*   properties defined for [`Widget`](Widget) userdata type
