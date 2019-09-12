@@ -8,19 +8,16 @@ Inherits from:
 [`Widget`](Widget)
 
 **Constructors**
-
-fl.Adjuster( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-
-*   `fl.Pack( i, i, i, i, ns ) ==> u`
-*   `fl.Pack( t ) ==> u` (table constructor syntax)
+*   `fl.Pack( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Pack{ table entries } ==> userdata Widget` (table constructor syntax)
 ---
 **Functions**
-*   methods defined for the [`Group`](Group) userdata type
-*   methods defined for the [`Widget`](Widget) userdata type
+*   methods defined for [`Group`](Group) userdata type
+*   methods defined for [`Widget`](Widget) userdata type
 ---
 **Properties**
-*   properties defined for the [`Group`](Group) userdata type
-*   properties defined for the [`Widget`](Widget) userdata type
+*   properties defined for [`Group`](Group) userdata type
+*   properties defined for [`Widget`](Widget) userdata type
 *   `obj.spacing ==> int padding` get ( pixels between children )
 *   `obj.spacing = int padding` set ( pixels between children )
 *   `obj.horizontal ==> bool status` get ( Fl_Group::type() )
