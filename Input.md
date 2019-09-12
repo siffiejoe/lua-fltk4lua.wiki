@@ -13,7 +13,7 @@ Inherits from:
 ---
 **Functions**
 *   methods defined for [`Widget`](Widget) userdata type
-*   `obj:copy( int destination ) ==> bool success` ( 0 current selection, 1 cut/paste clipboard )
+*   `obj:copy( int from ) ==> bool success` ( 0 selection, 1 clipboard.  returns 1 if copied )
 *   `obj:copy_cuts() ==> bool success` ( 0 if no change )
 *   `obj:cut( ) ==> bool success` ( Delete current selection.  return 0 )
 *   `obj:cut( int bytes ) ==> bool success` ( delete bytes after cursor.  return 0 )
@@ -22,7 +22,7 @@ Inherits from:
 *   `obj:insert( str text ) ==> bool success` ( insert text at cursor.  return 0 )
 *   `obj:replace( int begin, int end, *str text ) ==> bool success` ( delete from begin to end, then insert text. return 0 )
 *   `obj:size( int W, int H )` set ( width & height of widget )
-*   `obj:undo()` ( Undoes changes to text buffer )
+*   `obj:undo()` ( undo changes to text buffer )
 ---
 **Properties**
 *   properties defined for [`Widget`](Widget) userdata type
@@ -49,8 +49,10 @@ Inherits from:
 *   `obj.cursor_color = int|userdata color` set ( [Fl_color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a) )
 *   `obj.maximum_size ==> int max` get ( maximum length of input field in chars )
 *   `obj.maximum_size = int max` set ( maximum length of input field in chars )
-*   `obj.cursor_position ==> int index` get ( position of cursor, `Fl_Input_::position()` )
-*   `obj.cursor_position = int index` set ( position of cursor, `Fl_Input_::position( i )` )
+*   `obj.cursor_position ==> int index` get ( position of cursor,
+     corresponds to `Fl_Input_::position()` )
+*   `obj.cursor_position = int index` set ( position of cursor,
+    corresponds to `Fl_Input_::position( i )` )
 *   `obj.type ==> str mode` get ( see below )
 *   `obj.type = str mode` set ( see below )
 
