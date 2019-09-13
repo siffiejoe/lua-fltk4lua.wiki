@@ -58,7 +58,7 @@ Inherits from:
     > `obj.column_widths = table` set
 *   `obj.type ==> str mode` get
     > `obj.type = str mode` set  
-behavior can be selected by setting `type` property / mode to one of:
+behavior selected by setting `type` property / mode to:
     *   `"FL_NORMAL_BROWSER"` ( default )
     *   `"FL_SELECT_BROWSER"`
     *   `"FL_HOLD_BROWSER"`
