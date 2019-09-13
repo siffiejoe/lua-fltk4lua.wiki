@@ -8,7 +8,8 @@ Inherits from:
 
 **Constructors**
 *   `fl.Box( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-*   `fl.Box{ table entries } ==> userdata Widget` (table constructor syntax)
+*   `fl.Box{ table entries } ==> userdata Widget`
+    > ( table constructor syntax )
 ---
 **Functions**
 *   methods defined for [`Widget`](Widget) userdata type
