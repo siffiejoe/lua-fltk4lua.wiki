@@ -7,6 +7,7 @@ Corresponds to:
 **Functions**
 *   `obj:bounds( int min, int max )`
 *   `obj:clamp( int val ) ==> int newVal`
+    > clamps value to range
 *   `obj:format() ==> str val`
     > if step value zero then %g format  
     > else %.*f format w/ digits for step value  
