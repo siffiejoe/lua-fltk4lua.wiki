@@ -9,13 +9,13 @@ Inherits from:
 
 **Constructors**
 *   `fl.Menu_Bar( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-*   `fl.Menu_Bar{ table entries } ==> userdata Widget` (table constructor syntax)
+*   `fl.Menu_Bar{ table entries } ==> userdata Widget`
+    > ( table constructor syntax )
 ---
 **Functions**
-*   methods defined for the [`Menu`](Menu) userdata type
-*   methods defined for the [`Widget`](Widget) userdata type
+*   methods defined for [`Menu`](Menu) userdata type
+*   methods defined for [`Widget`](Widget) userdata type
 ---
 **Properties**
-*   properties defined for the [`Menu`](Menu) userdata type
-*   properties defined for the [`Widget`](Widget) userdata type
-
+*   properties defined for [`Menu`](Menu) userdata type
+*   properties defined for [`Widget`](Widget) userdata type
