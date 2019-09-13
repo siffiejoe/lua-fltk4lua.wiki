@@ -16,7 +16,7 @@ Inherits from:
 *   methods defined for [`Browser_`](Browser_) userdata type
 *   methods defined for [`Widget`](Widget) userdata type
 *   `obj:add( str text, *bool checked )`
-    > ( Add line to browser, set checkbox status )
+    > ( add line to browser, set checkbox status )
 *   `obj:check_all()`
 *   `obj:check_none()`
 *   `obj:checked( int line# ) ==> bool checked` get
@@ -36,5 +36,5 @@ Inherits from:
 *   `obj.nitems ==> int #lines`
 *   `obj.nchecked ==> #lines checked`
 
-(note: `Check_Browser` does not inherit methods and properties of `Group`,
-although `Fl_Check_Browser` is implemented as a sub-class of `Fl_Group`!)
+( note: `Check_Browser` does not inherit methods and properties of `Group`,
+although `Fl_Check_Browser` is implemented as a sub-class of `Fl_Group`! )
