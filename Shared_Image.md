@@ -6,8 +6,7 @@ Corresponds to:
 Inherits from:
 [`Image`](Image)
 
-**Constructors**  
-*Note: protected and cannot be used directly from program. Use get() or find() methods instead*
+**Constructors**
 *   `fl.Shared_Image.get( str name, *int W, *int H ) ==> userdata image` ( [Fl_Shared_Image](https://www.fltk.org/doc-1.3/classFl__Shared__Image.html) )
 *   `fl.Shared_Image.find( str name, *int W, *int H ) ==> userdata image` ( [Fl_Shared_Image](https://www.fltk.org/doc-1.3/classFl__Shared__Image.html) )
 ---
