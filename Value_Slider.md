@@ -10,7 +10,8 @@ Inherits from:
 
 **Constructors**
 *   `fl.Value_Slider( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-*   `fl.Value_Slider{ table entries } ==> userdata Widget` (table constructor syntax)
+*   `fl.Value_Slider{ table entries } ==> userdata Widget`
+    > ( table constructor syntax )
 ---
 **Functions**
 *   methods defined for [`Slider`](Slider) userdata type
