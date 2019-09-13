@@ -22,5 +22,5 @@ Inherits from:
 *   properties defined for [`Group`](Group) userdata type
 *   properties defined for [`Widget`](Widget) userdata type
 *   `obj.value ==> userdata widget` get
-    > `obj.value = userdata widget` set
-    > visible child
+    > `obj.value = userdata widget` set  
+    > ( visible child )
