@@ -9,7 +9,8 @@ Inherits from:
 
 **Constructors**
 *   `fl.Adjuster( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-*   `fl.Adjuster{ table entries } ==> userdata Widget` (table constructor syntax)
+*   `fl.Adjuster{ table entries } ==> userdata Widget`
+    > ( table constructor syntax )
 ---
 **Functions**
 *   methods defined for [`Valuator`](Valuator) userdata type
@@ -19,5 +20,5 @@ Inherits from:
 *   properties defined for [`Valuator`](Valuator) userdata type
 *   properties defined for [`Widget`](Widget) userdata type
 *   `obj.soft ==> bool` get
-*   `obj.soft = bool` set (draggable outside range)
-
+    > `obj.soft = bool` set  
+    > ( draggable outside range )
