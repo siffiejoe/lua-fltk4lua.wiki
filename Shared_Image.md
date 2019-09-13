@@ -7,8 +7,10 @@ Inherits from:
 [`Image`](Image)
 
 **Constructors**
-*   `fl.Shared_Image.get( str name, *int W, *int H ) ==> userdata image` ( [Fl_Shared_Image](https://www.fltk.org/doc-1.3/classFl__Shared__Image.html) )
-*   `fl.Shared_Image.find( str name, *int W, *int H ) ==> userdata image` ( [Fl_Shared_Image](https://www.fltk.org/doc-1.3/classFl__Shared__Image.html) )
+*   `fl.Shared_Image.get( str name, *int W, *int H ) ==> userdata image`
+    > ( [Fl_Shared_Image](https://www.fltk.org/doc-1.3/classFl__Shared__Image.html) )
+*   `fl.Shared_Image.find( str name, *int W, *int H ) ==> userdata image`
+    > ( [Fl_Shared_Image](https://www.fltk.org/doc-1.3/classFl__Shared__Image.html) )
 ---
 **Functions**
 *   methods defined for [`Image`](Image) userdata type
