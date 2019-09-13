@@ -9,7 +9,8 @@ Inherits from:
 
 **Constructors**
 *   `fl.Tabs( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-*   `fl.Tabs{ table entries } ==> userdata Widget` (table constructor syntax)
+*   `fl.Tabs{ table entries } ==> userdata Widget`
+    > ( table constructor syntax )
 ---
 **Functions**
 *   methods defined for [`Group`](Group) userdata type
@@ -23,7 +24,9 @@ Inherits from:
 **Properties**
 *   properties defined for [`Group`](Group) userdata type
 *   properties defined for [`Widget`](Widget) userdata type
-*   `obj.push ==> userdata group` get ( when clicked on )
-    > `obj.push = userdata group` set
-*   `obj.value ==> userdata widget` get ( currently visible widget / tab )
-    > `obj.value ==> userdata widget` set
+*   `obj.push ==> userdata group` get
+    > `obj.push = userdata group` set  
+    > ( when clicked on )
+*   `obj.value ==> userdata widget` get
+    > `obj.value ==> userdata widget` set  
+    > ( currently visible widget / tab )
