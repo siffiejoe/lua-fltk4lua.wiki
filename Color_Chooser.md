@@ -29,10 +29,10 @@ Inherits from:
 *   `obj.mode ==> int mode` get
     > `obj.mode = int mode` set  
 select mode:
-    *    rgb(0)
-    *    byte(1)
-    *    hex(2)
-    *    hsv(3)  
+    *    rgb ( 0 )
+    *    byte ( 1 )
+    *    hex ( 2 )
+    *    hsv ( 3 )  
 
 ( note: `Color_Chooser` does not inherit methods and properties of `Group`,
 although `Fl_Color_Chooser` is implemented as a sub-class of `Fl_Group`! )
