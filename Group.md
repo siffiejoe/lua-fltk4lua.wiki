@@ -21,13 +21,13 @@ Inherits from:
 *   `obj:add_resizable( userdata Widget )`
     > ( add and make resizable )
 *   `obj:begin()`
-    > ( Sets current group so you can build widget tree )
+    > ( set group so you can build widget tree )
 *   `obj:begin_group()`
     > ( same as `obj:begin()` )
 *   `obj:child( int location ) ==> userdata array`
     > ( Returns [array()](https://www.fltk.org/doc-1.3/classFl__Group.html#ab5a03e490bb0dc19f8da7e3e4acdca17)[location] )
 *   `obj:clear()`
-    > ( Deletes all child widgets from memory recursively )
+    > ( deletes all child widgets recursively )
 *   `obj:end_group()`
     > ( corresponds to `Fl_Group::end()` )
 *   `obj:find( userdata widget ) ==> int index`
