@@ -23,7 +23,7 @@ Corresponds to:
 *   `obj.hposition ==> int pos` get
     > `obj.hposition = int pos` set
 *   `obj.vposition ==> int pos` get
-    > `obj.vposition = pos` set  
+    > `obj.vposition = int pos` set  
     > ( corresponds to `Fl_Browser_::position()` )
 *   `obj.scrollbar_size ==> int pixels` get
     > `obj.scrollbar_size = int pixels` set
