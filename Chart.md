@@ -14,15 +14,15 @@ Inherits from:
 **Functions**
 *   methods defined for [`Widget`](Widget) userdata type
 *   `obj:add( int val, *str label, *int|userdata color )`
-    > ( add value to chart )
+    > ( add value to chart, [Fl_Color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a) )
 *   `obj:bounds() ==> int lower, int upper`
     > `obj:bounds( int lower, int upper )`
 *   `obj:clear()`
     > ( remove all values from chart )
 *   `obj:insert( int index, int val, *str label, *int|userdata color )`
-    > ( insert at index position )
+    > ( insert at index position, [Fl_Color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a) )
 *   `obj:replace( int index, int val, *str label, *int|userdata color )`
-    > ( replace at index position )
+    > ( replace at index position, [Fl_Color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a) )
 *   `obj:size( int W, int H )`
 ---
 **Properties**
