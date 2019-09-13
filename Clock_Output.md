@@ -21,9 +21,9 @@ Inherits from:
 *   `obj.hour ==> int Hour` get
 *   `obj.minute ==> int Min` get
 *   `obj.second ==> int Sec` get
-*   `obj.value ==> int|double time` get
-    > `obj.value = int|double time` set  
-    > ( seconds since UNIX epoch. type depends on `lua_Integer` )
+*   `obj.value ==> int time` get
+    > `obj.value = int time` set  
+    > ( seconds since UNIX epoch )
 *   `obj.type ==> str mode` get
     > `obj.type = str mode` set  
 select mode:
