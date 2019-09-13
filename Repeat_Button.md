@@ -9,7 +9,8 @@ Inherits from:
 
 **Constructors**
 *   `fl.Repeat_Button( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-*   `fl.Repeat_Button{ table entries } ==> userdata Widget` (table constructor syntax)
+*   `fl.Repeat_Button{ table entries } ==> userdata Widget`
+    > ( table constructor syntax )
 ---
 **Functions**
 *   methods defined for [`Button`](Button) userdata type
