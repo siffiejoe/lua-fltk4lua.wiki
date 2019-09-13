@@ -33,4 +33,3 @@ of your Lua source file):
     index based, and the `Fl_Menu_Item`s are not exposed as userdata.
     Instead there are extra methods on the widget that contains the
     menu items.
-
