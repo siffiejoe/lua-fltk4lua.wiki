@@ -9,7 +9,8 @@ Inherits from:
 
 **Constructors**
 *   `fl.Check_Button( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-*   `fl.Check_Button{ table entries } ==> userdata Widget` (table constructor syntax)
+*   `fl.Check_Button{ table entries } ==> userdata Widget`
+    > ( table constructor syntax )
 ---
 **Functions**
 *   methods defined for [`Button`](Button) userdata type
@@ -18,4 +19,3 @@ Inherits from:
 **Properties**
 *   properties defined for [`Button`](Button) userdata type
 *   properties defined for [`Widget`](Widget) userdata type
-
