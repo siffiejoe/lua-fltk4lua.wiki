@@ -36,7 +36,8 @@ Inherits from:
     > `obj.textsize = int pixels` set Fl_Fontsize
 *   `obj.textcolor ==> userdata color` get [Fl_Color](https://www.fltk.org/doc-1.3/group__fl__attributes.html)
     > `obj.textcolor = int|userdata color` set [Fl_Color](https://www.fltk.org/doc-1.3/group__fl__attributes.html)
-*   `obj.chart_size ==> int` get (corresponds to `Fl_Chart::size()`)
+*   `obj.chart_size ==> int` get
+    > ( corresponds to `Fl_Chart::size()` )
 *   `obj.type ==> str mode`
     > `obj.type = str mode`  
 select mode:
