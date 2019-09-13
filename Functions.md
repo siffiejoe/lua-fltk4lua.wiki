@@ -1,14 +1,27 @@
 ### Additional module functions:
 
-*   `fl.run() ==> i`
-*   `fl.wait( nd ) ==> b`
-*   `fl.check() ==> b`
-*   `fl.args( t )`
+*   `fl.run() ==> int exit_status`
+    > ( 0 on successful exit )  
+    > ( supposedly non-zero on errors, but FLTK calls exit directly instead )
+*   `fl.wait( *int seconds ) ==> bool visible_windows`
+*   `fl.check() ==> bool visible_windows`
+    > same as fl.wait(0)
+    > calling during a big calculation will keep screen updated
+*   `fl.args( table )`
+    > parse command line switches
 *   `fl.get_system_colors()`
-*   `fl.scheme() ==> ns`
-*   `fl.scheme( ns )`
+    > read user preference colors from system and use them  
+    > to call Fl::foreground(), Fl::background(), and Fl::background2()
+*   `fl.scheme() ==> *str current` get
+    > `fl.scheme( *str current )` set  
+    *    `"none"` default, resembles Win (95/98/Me/NT/2000) and old GTK/KDE  
+    *    `"base"` same as "none"  
+    *    `"plastic"` inspired by Aqua on Mac OS X  
+    *    `"gtk+"` inspired by Red Hat Bluecurve theme  
+    *    `"gleam"` inspired by Clearlooks Glossy scheme
 *   `fl.redraw()`
-*   `fl.option( s ) ==> b`
+    > redraw all widgets
+*   `fl.option( str ) ==> bool`
 *   `fl.option( s, b )`
 *   `fl.open_uri( s ) ==> b`
 *   `fl.inactive( iu ) ==> u`
