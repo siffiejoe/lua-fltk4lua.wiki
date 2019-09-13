@@ -38,7 +38,7 @@ select [sort_function](https://www.fltk.org/doc-1.3/group__filenames.html#ga41cd
     > `obj.textsize = int pixels` set
 *   `obj.filetype ==> str mode` get
     > `obj.filetype = str mode` set  
-select mode:
+    > select mode:
     *   `"FILES"` both files and directories are shown
     *   `"DIRECTORIES"` only directories are shown
 
