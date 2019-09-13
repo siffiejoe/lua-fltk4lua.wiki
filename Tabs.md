@@ -7,13 +7,23 @@ Inherits from:
 [`Group`](Group),
 [`Widget`](Widget)
 
-*   `fl.Tabs( i, i, i, i, ns ) ==> u`
-*   `fl.Tabs( t ) ==> u` (table constructor syntax)
-*   `obj:client_area( ni ) ==> i, i, i, i`
-*   methods defined for the [`Group`](Group) userdata type
-*   methods defined for the [`Widget`](Widget) userdata type
-*   `obj.push  [get: u; set: u]`
-*   `obj.value  [get: u; set: u]`
-*   properties defined for the [`Group`](Group) userdata type
-*   properties defined for the [`Widget`](Widget) userdata type
-
+**Constructors**
+*   `fl.Tabs( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Tabs{ table entries } ==> userdata Widget` (table constructor syntax)
+---
+**Functions**
+*   methods defined for [`Group`](Group) userdata type
+*   methods defined for [`Widget`](Widget) userdata type
+*   `obj:client_area( *int tabh ) ==> int X, int Y, int W, int H`
+    > tabh > 0: tab height, on top  
+    > tabh 0: tabs on top  
+    > tabh -1: tabs below  
+    > tabh < -1: tab height, below  
+---
+**Properties**
+*   properties defined for [`Group`](Group) userdata type
+*   properties defined for [`Widget`](Widget) userdata type
+*   `obj.push ==> userdata group` get ( when clicked on )
+    > `obj.push = userdata group` set
+*   `obj.value ==> userdata widget` get ( currently visible widget / tab )
+    > `obj.value ==> userdata widget` set
