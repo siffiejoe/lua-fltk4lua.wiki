@@ -15,7 +15,7 @@ Inherits from:
 *   methods defined for [`Group`](Group) userdata type
 *   methods defined for [`Widget`](Widget) userdata type
 *   `obj:clear()`
-    > ( Clear all but scrollbars )
+    > ( clear all but scrollbars )
 *   `obj:scroll_to( int X, int Y )`
 ---
 **Properties**
