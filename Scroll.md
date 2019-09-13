@@ -19,9 +19,11 @@ Inherits from:
 **Properties**
 *   properties defined for [`Group`](Group) userdata type
 *   properties defined for [`Widget`](Widget) userdata type
-*   `obj.scrollbar ==> userdata` get ( [Fl_Scrollbar](https://www.fltk.org/doc-1.3/classFl__Scrollbar.html) )*   `obj.xposition ==> int X` get
+*   `obj.xposition ==> int X` get
 *   `obj.yposition ==> int Y` get
-*   `obj.hscrollbar ==> userdata` get ( [Fl_Scrollbar](https://www.fltk.org/doc-1.3/classFl__Scrollbar.html) )*   `obj.scrollbar_size ==> int size` get ( in pixels )
+*   `obj.scrollbar ==> userdata` get ( [Fl_Scrollbar](https://www.fltk.org/doc-1.3/classFl__Scrollbar.html) )
+*   `obj.hscrollbar ==> userdata` get ( [Fl_Scrollbar](https://www.fltk.org/doc-1.3/classFl__Scrollbar.html) )
+*   `obj.scrollbar_size ==> int size` get ( in pixels )
 *   `obj.scrollbar_size = int size` set ( in pixels )
 *   `obj.type ==> str mode` get ( see below )
 *   `obj.type = str mode` set ( see below )
