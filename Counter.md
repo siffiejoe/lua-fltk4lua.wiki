@@ -20,7 +20,7 @@ Inherits from:
 *   properties defined for [`Valuator`](Valuator) userdata type
 *   properties defined for [`Widget`](Widget) userdata type
 *   `obj.step ==> int increment` get
-    > `obj.step = int|double increment` set
+    > `obj.step = int increment` set  
     > ( normal step )
 *   `obj.lstep = int increment` set
     > ( large step )
