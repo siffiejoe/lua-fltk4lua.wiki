@@ -36,6 +36,5 @@ Inherits from:
 *   `obj.nitems ==> int #lines`
 *   `obj.nchecked ==> #lines checked`
 
-(note: `Check_Browser` does not inherit the methods and properties of
-`Group`, although `Fl_Check_Browser` is implemented as a sub-class of
-`Fl_Group`!)
+(note: `Check_Browser` does not inherit methods and properties of `Group`,
+although `Fl_Check_Browser` is implemented as a sub-class of `Fl_Group`!)
