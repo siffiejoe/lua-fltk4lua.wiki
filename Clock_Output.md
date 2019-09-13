@@ -8,26 +8,25 @@ Inherits from:
 
 **Constructors**
 *   `fl.Clock_Output( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-*   `fl.Clock_Output{ table } ==> userdata Widget` (table constructor syntax)
+*   `fl.Clock_Output{ table } ==> userdata Widget`
+    > ( table constructor syntax )
 ---
 **Functions**
 *   methods defined for [`Widget`](Widget) userdata type
-*   `obj:setvalue( int H, int m, int s )` (corresponds to  
-    `Fl_Clock_Output::value(int H, int m, int s)`)
+*   `obj:setvalue( int H, int m, int s )`
+    > ( corresponds to `Fl_Clock_Output::value(int H, int m, int s)` )
 ---
 **Properties**
 *   properties defined for [`Widget`](Widget) userdata type
 *   `obj.hour ==> int Hour` get
 *   `obj.minute ==> int Min` get
 *   `obj.second ==> int Sec` get
-*   `obj.type ==> str mode` get (see below)
-*   `obj.type = str mode` set (see below)
-*   `obj.value ==> int|double time` get (seconds since epoch.  
-     type depends on `lua_Integer`)
-*   `obj.value = int|double time` set (seconds since epoch.  
-     type depends on `lua_Integer`)
 
-The `type` property / mode of clock (output) can be set to one of the following values:
-
-*   `"FL_SQUARE_CLOCK"` (default)
-*   `"FL_ROUND_CLOCK"`
+*   `obj.value ==> int|double time` get
+    > `obj.value = int|double time` set  
+    > ( seconds since UNIX epoch. type depends on `lua_Integer` )
+*   `obj.type ==> str mode` get
+    > `obj.type = str mode` set  
+select mode:
+    *   `"FL_SQUARE_CLOCK"` ( default )
+    *   `"FL_ROUND_CLOCK"`
