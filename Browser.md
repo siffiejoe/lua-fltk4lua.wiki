@@ -20,14 +20,18 @@ Inherits from:
 *   `obj:displayed( int line# ) ==> bool showing` ( 1 visible, 0 if not )
 *   `obj:hide()` ( hide entire browser )
     > `obj:hide( int line# )` ( hide line )
-*   `obj:insert( int line#, *str newtext )` ( insert item above line )
-*   `obj:load( str filename ) ==> bool, *str` ( 1 if OK, 0 on error w/ reason )
+*   `obj:insert( int line#, *str newtext )`
+    > ( insert item above line )
+*   `obj:load( str filename ) ==> bool, *str`
+    > ( 1 if OK, 0 on error w/ reason )
 *   `obj:make_visible( int line# )`
 *   `obj:move( int to, int from )`
     > ( Note: 'to' is calculated after line 'from' gets removed )
 *   `obj:remove( int line# )`
-*   `obj:select( int line# ) ==> bool state change` ( 1 if state changed, 0 if not )
-*   `obj:selected( int line# ) ==> bool status` ( 1 if item selected, 0 if not )
+*   `obj:select( int line# ) ==> bool state change`
+    > ( 1 if state changed, 0 if not )
+*   `obj:selected( int line# ) ==> bool status`
+    > ( 1 if item selected, 0 if not )
 *   `obj:show()` ( show entire browser )
 *   `obj:show( int line# )` ( show line )
 *   `obj:size( int W, int H )`
@@ -50,9 +54,11 @@ Inherits from:
     > `obj.middleline = int line#` set
 *   `obj.bottomline ==> int line#` get
     > `obj.bottomline = int line#` set
-*   `obj.column_char ==> str` get (default '\t' tab)
+*   `obj.column_char ==> str` get
+    > ( default '\t' tab )
     > `obj.column_char = str` set
-*   `obj.format_char ==> str` get (default @)
+*   `obj.format_char ==> str` get
+    > ( default @ )
     > `obj.format_char = str` set
 *   `obj.column_widths ==> table` get
     > `obj.column_widths = table` set
