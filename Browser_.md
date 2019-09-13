@@ -23,14 +23,13 @@ Corresponds to:
 *   `obj.hposition ==> int pos` get
     > `obj.hposition = int pos` set
 *   `obj.vposition ==> int pos` get
-    > `obj.vposition = pos` set
+    > `obj.vposition = pos` set  
     > ( corresponds to `Fl_Browser_::position()` )
 *   `obj.scrollbar_size ==> int pixels` get
     > `obj.scrollbar_size = int pixels` set
 *   `obj.scrollbar_width ==> int pixels` get
+    > `obj.scrollbar_width = int pixels` set  
     > ( deprecated, use `obj.scrollbar_size` instead )
-*   `obj.scrollbar_width = int pixels` set  
-    > ( deprecated, use `obj.scrollbar_size =` instead )
 *   `obj.has_scrollbar ==> str mode`
     > `obj.has_scrollbar = str mode`  
 select mode:
