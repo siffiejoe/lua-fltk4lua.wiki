@@ -9,7 +9,8 @@ Inherits from:
 
 **Constructors**
 *   `fl.Tile( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
-*   `fl.Tile{ table entries } ==> userdata Widget` (table constructor syntax)
+*   `fl.Tile{ table entries } ==> userdata Widget`
+    > ( table constructor syntax )
 ---
 **Functions**
 *   methods defined for [`Group`](Group) userdata type
