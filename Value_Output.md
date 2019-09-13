@@ -27,4 +27,3 @@ Inherits from:
 *   `obj.textsize = int size` set ( in pixels )
 *   `obj.textcolor ==> userdata color` get ( [Fl_color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a) )
 *   `obj.textcolor = int|userdata color` set ( [Fl_color](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a8b762953646f8abee866061f1af78a6a) )
-*   `obj.value_size ==> int bytes` get ( corresponds to `Fl_Input_::size()` )
