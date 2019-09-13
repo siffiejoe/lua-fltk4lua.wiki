@@ -7,11 +7,16 @@ Inherits from:
 [`Group`](Group),
 [`Widget`](Widget)
 
-*   `fl.Tile( i, i, i, i, ns ) ==> u`
-*   `fl.Tile( t ) ==> u` (table constructor syntax)
-*   `obj:position( i, i, i, i )`
-*   methods defined for the [`Group`](Group) userdata type
-*   methods defined for the [`Widget`](Widget) userdata type
-*   properties defined for the [`Group`](Group) userdata type
-*   properties defined for the [`Widget`](Widget) userdata type
-
+**Constructors**
+*   `fl.Tile( int X, int Y, int W, int H, *str label ) ==> userdata Widget`
+*   `fl.Tile{ table entries } ==> userdata Widget` (table constructor syntax)
+---
+**Functions**
+*   `obj:position( int oldX, int oldY, int newX, int newY )`
+    > Pass zero as oldX or oldY to disable drag in that direction
+*   methods defined for [`Group`](Group) userdata type
+*   methods defined for [`Widget`](Widget) userdata type
+---
+**Properties**
+*   properties defined for [`Group`](Group) userdata type
+*   properties defined for [`Widget`](Widget) userdata type
