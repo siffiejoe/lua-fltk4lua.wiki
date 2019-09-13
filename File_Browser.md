@@ -42,5 +42,5 @@ select [sort_function](https://www.fltk.org/doc-1.3/group__filenames.html#ga41cd
     *   `"FILES"` both files and directories are shown
     *   `"DIRECTORIES"` only directories are shown
 
-( note: `File_Browser` does not inherit methods and properties of`Group`,
+( note: `File_Browser` does not inherit methods and properties of`Group`,  
 although `Fl_File_Browser` is implemented as a sub-class of `Fl_Group`! )
