@@ -94,12 +94,20 @@
     *    `1` byte
     *    `2` hex
     *    `3` hsv
-*   `fl.dir_chooser( s, s, b ) == ns`
-*   `fl.file_chooser( s, s, s, b ) ==> ns`
-*   `fl.input( s, ns ) ==> ns`
-*   `fl.message( s )`
-*   `fl.password( s, ns ) ==> ns`
-*   `fl.message_hotspot( b )`
-*   `fl.message_hotspot() ==> b`
-*   `fl.add_fd( i, f, nu )`
-*   `fl.remove_fd( i, nu )`
+*   `fl.dir_chooser( str title, str dirname, bool relative_path ) == *str dir`
+    > 0 for absolute path return, otherwise relative
+*   `fl.file_chooser( str title, str pattern_filter, str filename, bool relative_path ) == *str file`
+*   `fl.input( str formatted_msg, *str default ) ==> *str text`
+    > standard [sprintf](http://www.cplusplus.com/reference/cstdio/printf/) formatting
+*   `fl.message( str formatted_msg )`
+    > shows an info box, standard [sprintf](http://www.cplusplus.com/reference/cstdio/printf/) formatting
+*   `fl.password( str formatted_msg, *str default ) ==> *str pswd`
+    > standard [sprintf](http://www.cplusplus.com/reference/cstdio/printf/) formatting
+*   `fl.message_hotspot() ==> bool follow_mouse` get
+    > `fl.message_hotspot( bool follow_mouse )` set  
+    > when true, messages pop up where the mouse is
+*   `fl.add_fd( int descriptor, callback function, *userdata )`
+    > Adds [file descriptor](https://www.fltk.org/doc-1.3/classFl.html#a799b8278326b3c2db15687c43c11aaf6) to listen to  
+    > then calls specified [callback function](https://www.fltk.org/doc-1.3/group__callback__functions.html#ga2cff1a51089da7653ab49bae499dfbf4)
+*   `fl.remove_fd( int descriptor, *userdata when )`
+    > [removes](https://www.fltk.org/doc-1.3/classFl.html#a1c7766bf3e45e170fe1741e98092e55f) file descriptor handler
