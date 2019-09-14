@@ -41,18 +41,59 @@
 *   `fl.color_average( int|userdata color, int|userdata color ) ==> userdata color`
 *   `fl.lighter( int|userdata color ) ==> userdata color`
     > return lighter version of specified color
-
-*   `fl.darger( iu ) == u`
-
-*   `fl.rgb_color( i [, i, i] ) ==> u`
-*   `fl.get_color( ui ) ==> i, i, i`
-*   `fl.set_color( ui, i, i, i )`
-*   `fl.cursor( s, iu, iu )`
-*   `fl.shortcut_label( isu ) ==> s`
-*   `fl.alert( s )`
-*   `fl.beep( ns )`
-*   `fl.choice( s, ns, ns, ns ) ==> ns`
-*   `fl.color_chooser( ns, ni, ni, ni, ni ) ==> nu`
+*   `fl.darker( int|userdata color ) == userdata color`
+    > return darker version of specified color
+*   `fl.rgb_color( int grey ) ==> userdata color`
+    > returns 24-bit greyscale value closest to g, g, g
+*   `fl.rgb_color( int red, int green, int blue ) ==> userdata color`
+    > returns 24-bit color value closest to r, g, b
+*   `fl.get_color( int|userdata color ) ==> int red, int green, int blue`
+*   `fl.set_color( int|userdata color, int red, int green, int blue )`
+    > Sets an entry in fl_color index table
+*   `fl.cursor( str cursor, int|userdata color, int|userdata color )`
+    > [Fl_Cursor](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a72bde974edc7926b1217dd51b8c7e8e0)
+    *    `"FL_CURSOR_DEFAULT"`
+    *    `"FL_CURSOR_ARROW"`
+    *    `"FL_CURSOR_CROSS"`
+    *    `"FL_CURSOR_WAIT"`
+    *    `"FL_CURSOR_INSERT"`
+    *    `"FL_CURSOR_HAND"`
+    *    `"FL_CURSOR_HELP"`
+    *    `"FL_CURSOR_MOVE"`
+    *    `"FL_CURSOR_NS"`
+    *    `"FL_CURSOR_WE"`
+    *    `"FL_CURSOR_NWSE"`
+    *    `"FL_CURSOR_NESW"`
+    *    `"FL_CURSOR_N"`
+    *    `"FL_CURSOR_NE"`
+    *    `"FL_CURSOR_E"`
+    *    `"FL_CURSOR_SE"`
+    *    `"FL_CURSOR_S"`
+    *    `"FL_CURSOR_SW"`
+    *    `"FL_CURSOR_W"`
+    *    `"FL_CURSOR_NW"`
+    *    `"FL_CURSOR_NONE"`
+*   `fl.shortcut_label( int|str|userdata shortcut ) ==> str human-readable`
+    > human-readable string from a keyboard shortcut
+*   `fl.alert( str message )`
+    > shows an alert message dialog box
+*   `fl.beep( *str mode )`
+    > [Fl_Beep](https://www.fltk.org/doc-1.3/fl__ask_8H.html#af2427850080f7b2ddc65f9a0f1e2067c)
+    *    `"FL_BEEP_DEFAULT"`
+    *    `"FL_BEEP_MESSAGE"`
+    *    `"FL_BEEP_ERROR"`
+    *    `"FL_BEEP_QUESTION"`
+    *    `"FL_BEEP_PASSWORD"`
+    *    `"FL_BEEP_NOTIFICATION"`
+*   `fl.choice( str message, *str button_0, *str button_1, *str button_2 ) ==> *str selected`
+    > dialog w/ *printf* style message  
+    > up to 3 customizable buttons
+*   `fl.color_chooser( *str name, *int red, *int green, *int blue, *int mode ) ==> *userdata color`
+    > select [mode](https://www.fltk.org/doc-1.3/classFl__Color__Chooser.html#ad69490941f34eb573bc78d30f3fa002a):
+    *    `0` rgb
+    *    `1` byte
+    *    `2` hex
+    *    `3` hsv
 *   `fl.dir_chooser( s, s, b ) == ns`
 *   `fl.file_chooser( s, s, s, b ) ==> ns`
 *   `fl.input( s, ns ) ==> ns`
@@ -62,5 +103,3 @@
 *   `fl.message_hotspot() ==> b`
 *   `fl.add_fd( i, f, nu )`
 *   `fl.remove_fd( i, nu )`
-
-
