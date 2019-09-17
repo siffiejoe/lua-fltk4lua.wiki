@@ -73,18 +73,21 @@ Inherits from:
 *   `obj.label ==> str label` get
     > `obj.label = str label` set
 *   `obj.modal ==> bool own_events` get
-  > `obj.modal = bool own_events` set
+    > `obj.modal = bool own_events` set
 *   `obj.shown ==> bool onscreen` get
 *   `obj.border ==> bool onscreen` get
 *   `obj.x_root ==> int left_corner_of_window` get
 *   `obj.y_root ==> int top_corner_of_window` get
-*   `obj.xclass  [get: s; set: s]`
-*   `obj.override  [get: b; set: -]`
-*   `obj.iconlabel  [get: s; set: s]`
-*   `obj.non_modal  [get: b; set: -]`
-*   `obj.decorated_h  [get: i; set: -]`
-*   `obj.decorated_w  [get: i; set: -]`
-*   `obj.menu_window  [get: b; set: -]`
-*   `obj.tooltip_window  [get: b; set: -]`
-*   `obj.fullscreen_active  [get: b; set: -]`
-*   `obj.xid  [get: ui; set: -]`
+*   `obj.xclass ==> str window_class` get
+    > `obj.xclass = str window_class` set
+*   `obj.override ==> bool FL_OVERRIDE` get
+*   `obj.iconlabel ==> str label` get
+    > `obj.iconlabel = str label` set
+*   `obj.non_modal ==> bool if_modal_or_nonmodal` get
+*   `obj.decorated_h ==> int height_of_window_including_border` get
+*   `obj.decorated_w ==> int width_of_window_including_border` get
+*   `obj.menu_window ==> bool if_window_is_menu` get
+*   `obj.tooltip_window ==> bool if_window_is_tooltip` get
+*   `obj.fullscreen_active ==> bool if_window_is_fullscreen` get
+*   `obj.xid int|userdata xid` get
+    > [XID](https://www.fltk.org/doc-1.3/osissues.html#osissues_unix) of window, 0 if not shown
