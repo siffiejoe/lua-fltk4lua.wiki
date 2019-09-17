@@ -20,9 +20,9 @@ Inherits from:
 *   `obj:clear_border()`
     > turn window manager border off  
     > only works before show() is called
-*   `obj:cursor( str cursor, *int|userdata hotx, *int|userdata hoty )`
-    > same cursor options as `obj:default_cursor()` below  
-    > if you specify hotx and hoty coords, that's the pixel point that actually clicks on-screen
+*   `obj:cursor( str cursor, *int|userdata hotX, *int|userdata hotY )`
+    > same cursor options as `obj:default_cursor()`, below  
+    > optional hotX and hotY coords, pixel point that actually clicks on-screen
 *   `obj:default_cursor( str cursor, *int|userdata hotx, *int|userdata hoty )`
     > [Fl_Cursor](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a72bde974edc7926b1217dd51b8c7e8e0)
     *    `"FL_CURSOR_DEFAULT"`
@@ -70,12 +70,14 @@ Inherits from:
 **Properties**
 *   properties defined for the [`Group`](Group) userdata type
 *   properties defined for the [`Widget`](Widget) userdata type
-*   `obj.label  [get: s; set: s]`
-*   `obj.modal  [get: b; set: b]`
-*   `obj.shown  [get: b; set: -]`
-*   `obj.border  [get: b; set: -]`
-*   `obj.x_root  [get: i; set: -]`
-*   `obj.y_root  [get: i; set: -]`
+*   `obj.label ==> str label` get
+    > `obj.label = str label` set
+*   `obj.modal ==> bool own_events` get
+  > `obj.modal = bool own_events` set
+*   `obj.shown ==> bool onscreen` get
+*   `obj.border ==> bool onscreen` get
+*   `obj.x_root ==> int left_corner_of_window` get
+*   `obj.y_root ==> int top_corner_of_window` get
 *   `obj.xclass  [get: s; set: s]`
 *   `obj.override  [get: b; set: -]`
 *   `obj.iconlabel  [get: s; set: s]`
