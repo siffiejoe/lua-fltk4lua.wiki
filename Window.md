@@ -21,7 +21,8 @@ Inherits from:
     > turn window manager border off  
     > only works before show() is called
 *   `obj:cursor( str cursor, *int|userdata hotx, *int|userdata hoty )`
-    > same cursor options as `obj:default_cursor()` below
+    > same cursor options as `obj:default_cursor()` below  
+    > if you specify hotx and hoty coords, that's the pixel point that actually clicks on-screen
 *   `obj:default_cursor( str cursor, *int|userdata hotx, *int|userdata hoty )`
     > [Fl_Cursor](https://www.fltk.org/doc-1.3/Enumerations_8H.html#a72bde974edc7926b1217dd51b8c7e8e0)
     *    `"FL_CURSOR_DEFAULT"`
@@ -46,14 +47,25 @@ Inherits from:
     *    `"FL_CURSOR_NW"`
     *    `"FL_CURSOR_NONE"`
 *   `obj:fullscreen()`
-*   `obj:fullscreen_off( [i, i, i, i] )`
+    > no border
+*   `obj:fullscreen_off()`
+*   `obj:fullscreen_off( int X, int Y, int W, int H )`
+    > specifies resize
 *   `obj:iconize()`
+    > call show() to restore window
 *   `obj:make_current()`
+    > so that you can add extra widgets to specified obj window
 *   `obj:set_modal()`
+    > remain on top, only obj window that receives events
 *   `obj:set_non_modal()`
+    > on top, but other windows still receive events
 *   `obj:set_override()`
-*   `obj:show( nt )`
-*   `obj:size_range( i, i, ni, ni, ni, ni, b )`
+    > activates flags NOBORDER|FL_OVERRIDE
+*   `obj:show( *table )`
+    > puts window on screen, optional commandline arguments
+*   `obj:size_range( int minW, int minH, *int maxW, int maxH, *incW, int incH, bool aspect )`
+    > smallest, and optional largest, window can be.  
+    > incW and incH are increments. set aspect to preserve aspect ratio
 ---
 **Properties**
 *   properties defined for the [`Group`](Group) userdata type
