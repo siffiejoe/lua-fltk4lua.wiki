@@ -32,17 +32,6 @@ locations of FLTK header files and libraries:
     luarocks install fltk4lua \
         FLTK_INCDIR=/path/to/FL/incdir FLTK_LIBDIR=/path/to/fltk/libs
 
-If you are building on Windows for Lua 5.3, you will also need to
-install an updated `luarocks-build-cpp` rock, because the one in the
-main LuaRocks repository (version 0.1 at the time of this writing) is
-not compatible with Lua 5.3. You can find a working fork [here on
-GitHub][2], or in a separate manifest in the LuaRocks repository:
-
-    luarocks install --server=http://luarocks.org/manifests/siffiejoe \
-        luarocks-build-cpp
-
-  [2]:  https://github.com/siffiejoe/luarocks-build-cpp
-
 
 ###         Installing the development version via LuaRocks        ###
 
